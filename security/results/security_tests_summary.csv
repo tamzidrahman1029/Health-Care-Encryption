@@ -1,0 +1,13 @@
+test,expected,passed,detail
+T1_correct_hybrid_roundtrip,success,True,recovered key matches original AES-256 key
+T2_wrong_ECC_key_correct_MLKEM_key,failure,True,InvalidTag
+T3_correct_ECC_key_wrong_MLKEM_key,failure,True,InvalidTag
+T4_both_branch_keys_wrong,failure,True,InvalidTag
+T5_tampered_ephemeral_ECC_public_key,failure,True,ValueError
+T6_tampered_MLKEM_ciphertext,failure,True,InvalidTag
+T7_tampered_AES_GCM_nonce,failure,True,InvalidTag
+T8_tampered_wrapped_AES_key,failure,True,InvalidTag
+T9_spliced_transcript_packages,failure,True,InvalidTag
+T10_fresh_ephemeral_and_nonce,distinct_packages,True,two encapsulations produce different packages
+T11_EHR_ciphertext_tamper_detection,failure,True,InvalidTag
+T12_wrong_AES_key_decryption,failure,True,InvalidTag

@@ -1,0 +1,80 @@
+{
+  "total": 12,
+  "passed": 12,
+  "all_passed": true,
+  "hybrid_package_bytes": 1214,
+  "tests": [
+    {
+      "test": "T1_correct_hybrid_roundtrip",
+      "expected": "success",
+      "passed": true,
+      "detail": "recovered key matches original AES-256 key"
+    },
+    {
+      "test": "T2_wrong_ECC_key_correct_MLKEM_key",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    },
+    {
+      "test": "T3_correct_ECC_key_wrong_MLKEM_key",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    },
+    {
+      "test": "T4_both_branch_keys_wrong",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    },
+    {
+      "test": "T5_tampered_ephemeral_ECC_public_key",
+      "expected": "failure",
+      "passed": true,
+      "detail": "ValueError"
+    },
+    {
+      "test": "T6_tampered_MLKEM_ciphertext",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    },
+    {
+      "test": "T7_tampered_AES_GCM_nonce",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    },
+    {
+      "test": "T8_tampered_wrapped_AES_key",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    },
+    {
+      "test": "T9_spliced_transcript_packages",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    },
+    {
+      "test": "T10_fresh_ephemeral_and_nonce",
+      "expected": "distinct_packages",
+      "passed": true,
+      "detail": "two encapsulations produce different packages"
+    },
+    {
+      "test": "T11_EHR_ciphertext_tamper_detection",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    },
+    {
+      "test": "T12_wrong_AES_key_decryption",
+      "expected": "failure",
+      "passed": true,
+      "detail": "InvalidTag"
+    }
+  ]
+}
