@@ -1,7 +1,11 @@
-# Sample Hardhat 3 Project (minimal)
+# Secure EHR Sharing Framework
 
-This project has a minimal setup of Hardhat 3, without any plugins.
+Implementation and experiment artifacts for a secure hospital-to-hospital EHR sharing framework using:
 
-## What's included?
+- AES-256-GCM for EHR payload encryption
+- Hybrid ECC P-256 + ML-KEM-768 for AES key protection
+- Solidity smart contract on a local Hardhat blockchain for metadata and access control
+- Local off-chain object storage for encrypted EHR files
 
-The project includes native support for TypeScript, Hardhat scripts, tasks, and support for Solidity compilation and tests.
+See `CODE_STRUCTURE.md` for the folder-by-folder map and run commands.
+See `REVISION_SUMMARY.md` for the final measured results.
