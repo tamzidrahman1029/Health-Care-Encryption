@@ -5,7 +5,6 @@ import uvicorn
 
 app = FastAPI(title="Private EHR Object Storage")
 
-# Storage directory inside storage_server folder
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STORAGE_DIR = os.path.join(BASE_DIR, "ehr_object_storage")
 os.makedirs(STORAGE_DIR, exist_ok=True)
@@ -14,7 +13,6 @@ os.makedirs(STORAGE_DIR, exist_ok=True)
 async def upload_file(file: UploadFile = File(...)):
     file_path = os.path.join(STORAGE_DIR, file.filename)
     
-    # Save encrypted file in chunks
     with open(file_path, "wb") as buffer:
         while chunk := await file.read(1024 * 1024):  # 1MB chunks
             buffer.write(chunk)

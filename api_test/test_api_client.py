@@ -1,5 +1,8 @@
+from pathlib import Path
+
 import requests
 
+BASE_DIR = Path(__file__).resolve().parent
 url = "http://127.0.0.1:8000/api/v1/request-ehr/PATIENT_101"
 headers = {
     "Authorization": "Bearer Hospital_B_Secret_Token_2026"
@@ -11,8 +14,7 @@ response = requests.get(url, headers=headers)
 print(f"[+] HTTP Status Code: {response.status_code}")
 
 if response.status_code == 200:
-    # Save the binary payload to disk
-    output_filename = "downloaded_PATIENT_101_EHR.bin"
+    output_filename = BASE_DIR / "downloaded_PATIENT_101_EHR.bin"
     with open(output_filename, "wb") as f:
         f.write(response.content)
     

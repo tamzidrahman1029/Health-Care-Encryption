@@ -1,19 +1,23 @@
 import os
 import json
 import hashlib
+from pathlib import Path
 from fastapi import FastAPI, HTTPException, Depends, Header
 from fastapi.responses import FileResponse
 from web3 import Web3
 
+BASE_DIR = Path(__file__).resolve().parent
+ROOT = BASE_DIR.parent
+
 app = FastAPI(title="Secure EHR Hospital-to-Hospital Sharing API")
 
-STORAGE_DIR = "private_storage"
+STORAGE_DIR = BASE_DIR / "private_storage"
 os.makedirs(STORAGE_DIR, exist_ok=True)
 
 w3 = Web3(Web3.HTTPProvider("http://127.0.0.1:8545"))
 contract_address = "0x5FbDB2315678afecb367f032d93F642f64180aa3"
 
-with open("EHRStorage_ABI.json", "r") as f:
+with open(ROOT / "blockchain" / "EHRStorage_ABI.json", "r") as f:
     abi = json.load(f)
 
 contract = w3.eth.contract(address=contract_address, abi=abi)
@@ -55,7 +59,7 @@ def request_ehr(patient_id: str, caller_identity: str = Depends(verify_token)):
         raise HTTPException(status_code=500, detail=f"Blockchain Read Error: {str(e)}")
 
     # 2. Fetch Encrypted EHR from Local Storage
-    file_path = os.path.join(STORAGE_DIR, f"{patient_id}_EHR.bin")
+    file_path = STORAGE_DIR / f"{patient_id}_EHR.bin"
     if not os.path.exists(file_path):
         raise HTTPException(status_code=404, detail=f"Encrypted EHR file not found in private storage")
 

@@ -3,7 +3,6 @@ import time
 import hashlib
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
-# --- CONFIGURATION & UTILS ---
 KEM_ALG = "ML-KEM-768"
 
 def print_header(title):

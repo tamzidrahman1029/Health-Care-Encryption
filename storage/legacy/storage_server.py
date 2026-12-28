@@ -1,13 +1,15 @@
 import os
 import shutil
+from pathlib import Path
+
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.responses import FileResponse
 
-app = FastAPI(title="Private EHR Object Storage")
+BASE_DIR = Path(__file__).resolve().parent.parent
+STORAGE_DIR = BASE_DIR / "ehr_object_storage"
+STORAGE_DIR.mkdir(parents=True, exist_ok=True)
 
-# Storage Directory
-STORAGE_DIR = "./ehr_object_storage"
-os.makedirs(STORAGE_DIR, exist_ok=True)
+app = FastAPI(title="Private EHR Object Storage")
 
 @app.post("/upload")
 async def upload_file(file: UploadFile = File(...)):
