@@ -1,8 +1,10 @@
 import json
 import os
+from pathlib import Path
+
 from web3 import Web3
 
-# 1. Connect to Local Hardhat Node
+BASE_DIR = Path(__file__).resolve().parent
 RPC_URL = "http://127.0.0.1:8545"
 w3 = Web3(Web3.HTTPProvider(RPC_URL))
 
@@ -12,19 +14,17 @@ if not w3.is_connected():
 
 print("[+] Connected to Hardhat Local Blockchain!")
 
-# 2. Deployed Contract Details
-CONTRACT_ADDRESS = "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9"
+CONTRACT_ADDRESS = w3.to_checksum_address(
+    os.environ.get("EHR_CONTRACT_ADDRESS", "0x5FbDB2315678afecb367f032d93F642f64180aa3")
+)
 
-# Load Contract ABI from Hardhat Artifacts
-ABI_PATH = os.path.join("blockchain", "artifacts", "contracts", "EHRStorage.sol", "EHRStorage.json")
+ABI_PATH = BASE_DIR / "EHRStorage_ABI.json"
 
 with open(ABI_PATH, "r") as f:
-    contract_json = json.load(f)
-    contract_abi = contract_json["abi"]
+    contract_abi = json.load(f)
 
 contract = w3.eth.contract(address=CONTRACT_ADDRESS, abi=contract_abi)
 
-# 3. Test Register Record Function
 def register_ehr_on_chain(patient_id, file_url, sha256_hash):
     # Using Account #0 from Hardhat node
     account = w3.eth.accounts[0]

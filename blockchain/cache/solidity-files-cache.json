@@ -2,8 +2,8 @@
   "_format": "hh-sol-cache-2",
   "files": {
     "D:\\Encryption\\blockchain\\contracts\\EHRStorage.sol": {
-      "lastModificationDate": 1789843142798,
-      "contentHash": "168fda5512458107d17648741e68c12f",
+      "lastModificationDate": 1790107136692,
+      "contentHash": "2e7498b0748ea7cb85bfe4a690ace94c",
       "sourceName": "contracts/EHRStorage.sol",
       "solcConfig": {
         "version": "0.8.20",

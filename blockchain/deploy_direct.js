@@ -10,7 +10,7 @@ async function main() {
   const wallet = new ethers.Wallet(privateKey, provider);
 
   // Path pointing to artifacts folder
-  const artifactPath = path.join(__dirname, '../artifacts/contracts/EHRStorage.sol/EHRStorage.json');
+  const artifactPath = path.join(__dirname, 'artifacts/contracts/EHRStorage.sol/EHRStorage.json');
   
   if (!fs.existsSync(artifactPath)) {
     console.error("[-] Artifact not found! Make sure you ran 'npx hardhat compile'.");

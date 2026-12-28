@@ -1,0 +1,2956 @@
+{
+  "metadata": {
+    "rpc_url": "http://127.0.0.1:8545",
+    "chain_id": 31337,
+    "benchmark_contract": "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+    "n_trials": 100,
+    "n_deploy_trials": 10,
+    "warmup": 5,
+    "timestamp_utc": "2026-12-28T11:55:40.435Z"
+  },
+  "latency_ms": {
+    "deploy": {
+      "n": 10,
+      "mean": 272.14782,
+      "median": 268.47800000000007,
+      "std": 31.894316820322473,
+      "min": 235.6295,
+      "max": 342.9288999999999,
+      "p95": 342.9288999999999,
+      "ci95_half": 19.768302371178713
+    },
+    "addRecord": {
+      "n": 100,
+      "mean": 181.5664179999997,
+      "median": 182.7856499999998,
+      "std": 17.24158196297957,
+      "min": 135.33350000000064,
+      "max": 220.28880000000026,
+      "p95": 210.96229999999923,
+      "ci95_half": 3.3793500647439956
+    },
+    "grantAccess": {
+      "n": 100,
+      "mean": 168.60973999999987,
+      "median": 166.72565000000395,
+      "std": 18.613962034304866,
+      "min": 119.98969999999827,
+      "max": 227.0537000000004,
+      "p95": 199.8693000000003,
+      "ci95_half": 3.6483365587237535
+    },
+    "revokeAccess": {
+      "n": 100,
+      "mean": 180.52552399999996,
+      "median": 179.92540000000008,
+      "std": 22.042336468091484,
+      "min": 123.64580000000024,
+      "max": 279.52210000000196,
+      "p95": 211.52260000000388,
+      "ci95_half": 4.320297947745931
+    },
+    "getRecords_read": {
+      "n": 100,
+      "mean": 26.237915999999778,
+      "median": 26.628850000000966,
+      "std": 7.5018582328649135,
+      "min": 15.50119999999879,
+      "max": 48.608400000000074,
+      "p95": 34.455000000001746,
+      "ci95_half": 1.470364213641523
+    }
+  },
+  "gas": {
+    "deploy": {
+      "gas_used": {
+        "n": 10,
+        "mean": 1079140,
+        "median": 1079140,
+        "std": 0,
+        "min": 1079140,
+        "max": 1079140,
+        "p95": 1079140,
+        "ci95_half": 0
+      },
+      "gas_cost_eth": {
+        "n": 10,
+        "mean": 0.001197690290243756,
+        "median": 0.00119022587465511,
+        "std": 0.00004543770254768425,
+        "min": 0.00114134391413938,
+        "max": 0.00127670546341952,
+        "p95": 0.00127670546341952,
+        "ci95_half": 0.000028162579812399877
+      }
+    },
+    "addRecord": {
+      "gas_used": {
+        "n": 100,
+        "mean": 300999.6,
+        "median": 301002,
+        "std": 7.2362722698663475,
+        "min": 300978,
+        "max": 301002,
+        "p95": 301002,
+        "ci95_half": 1.418309364893804
+      },
+      "gas_cost_eth": {
+        "n": 100,
+        "mean": 0.0003014076428134019,
+        "median": 0.000301002002408016,
+        "std": 0.0000017675540515357658,
+        "min": 0.000301002002408016,
+        "max": 0.000314397700969374,
+        "p95": 0.00030280499966538,
+        "ci95_half": 3.464405941010101e-7
+      }
+    },
+    "grantAccess": {
+      "gas_used": {
+        "n": 100,
+        "mean": 47943.8,
+        "median": 47945,
+        "std": 3.6181361349331627,
+        "min": 47933,
+        "max": 47945,
+        "p95": 47945,
+        "ci95_half": 0.7091546824468999
+      },
+      "gas_cost_eth": {
+        "n": 100,
+        "mean": 0.00004800074260238142,
+        "median": 0.00004794500038356,
+        "std": 2.4490226873875953e-7,
+        "min": 0.00004794500038356,
+        "max": 0.000049805719589758,
+        "p95": 0.000048187957879851,
+        "ci95_half": 4.800084467279687e-8
+      }
+    },
+    "revokeAccess": {
+      "gas_used": {
+        "n": 100,
+        "mean": 26021.8,
+        "median": 26023,
+        "std": 3.6181361349331507,
+        "min": 26011,
+        "max": 26023,
+        "p95": 26023,
+        "ci95_half": 0.7091546824468975
+      },
+      "gas_cost_eth": {
+        "n": 100,
+        "mean": 0.000026048843877382715,
+        "median": 0.000026023000208184,
+        "std": 1.1504370110834008e-7,
+        "min": 0.000026023000208184,
+        "max": 0.000026900410744029,
+        "p95": 0.000026132087161519,
+        "ci95_half": 2.2548565417234655e-8
+      }
+    },
+    "getRecords_read": {
+      "gas_used": 0
+    }
+  },
+  "samples": {
+    "deploy": [
+      {
+        "latency_ms": 235.6295,
+        "gas_used": 1079140,
+        "gas_price_wei": 1183076768,
+        "gas_cost_eth": 0.00127670546341952,
+        "gas_cost_gwei": 1276705.46341952,
+        "block_number": 13,
+        "tx_hash": "0x56411eb1e856ee8c856a9eb554ed224d72ddeac071bb579632f3c230774b1197"
+      },
+      {
+        "latency_ms": 240.20319999999992,
+        "gas_used": 1079140,
+        "gas_price_wei": 1161015362,
+        "gas_cost_eth": 0.00125289811774868,
+        "gas_cost_gwei": 1252898.11774868,
+        "block_number": 14,
+        "tx_hash": "0x9d6f513b85d2fd2b8d3a2edb8715fab9633ea62b1f0cc5ebbe58b5509f734995"
+      },
+      {
+        "latency_ms": 249.9756000000002,
+        "gas_used": 1079140,
+        "gas_price_wei": 1141612434,
+        "gas_cost_eth": 0.00123195964202676,
+        "gas_cost_gwei": 1231959.64202676,
+        "block_number": 15,
+        "tx_hash": "0xc7539fb1753ebd455b2a7c872f71822c2a81654b3fbfde699c6b10b844f85233"
+      },
+      {
+        "latency_ms": 277.6346000000003,
+        "gas_used": 1079140,
+        "gas_price_wei": 1124547629,
+        "gas_cost_eth": 0.00121354432835906,
+        "gas_cost_gwei": 1213544.32835906,
+        "block_number": 16,
+        "tx_hash": "0xce2b473d21f0ba185f8ca637e8661a943aba9ecbf71d91578896b5ac397d5848"
+      },
+      {
+        "latency_ms": 282.0513000000001,
+        "gas_used": 1079140,
+        "gas_price_wei": 1109539194,
+        "gas_cost_eth": 0.00119734812581316,
+        "gas_cost_gwei": 1197348.12581316,
+        "block_number": 17,
+        "tx_hash": "0x5852efb847dd64638958ac1bb3d9fd9a5a5a8f8753bb414f2b5be121d4fca821"
+      },
+      {
+        "latency_ms": 254.10410000000047,
+        "gas_used": 1079140,
+        "gas_price_wei": 1096339329,
+        "gas_cost_eth": 0.00118310362349706,
+        "gas_cost_gwei": 1183103.62349706,
+        "block_number": 18,
+        "tx_hash": "0xc84571b575b63e7553c215d9d59207270fd618fdb25a615bb75272741d6ca80d"
+      },
+      {
+        "latency_ms": 295.15759999999955,
+        "gas_used": 1079140,
+        "gas_price_wei": 1084730095,
+        "gas_cost_eth": 0.0011705756347183,
+        "gas_cost_gwei": 1170575.6347183,
+        "block_number": 19,
+        "tx_hash": "0xa4f886786cbc8847c600bdd34fdb0fe3dda8c51594b7bc62c3c62bdca2957d45"
+      },
+      {
+        "latency_ms": 259.3213999999998,
+        "gas_used": 1079140,
+        "gas_price_wei": 1074519815,
+        "gas_cost_eth": 0.0011595573131591,
+        "gas_cost_gwei": 1159557.3131591,
+        "block_number": 20,
+        "tx_hash": "0x153b3f4f7fb22cdac1649232206c49e5afee68de4c399c9e6e2bb73c15b38e07"
+      },
+      {
+        "latency_ms": 284.47199999999975,
+        "gas_used": 1079140,
+        "gas_price_wei": 1065539911,
+        "gas_cost_eth": 0.00114986673955654,
+        "gas_cost_gwei": 1149866.73955654,
+        "block_number": 21,
+        "tx_hash": "0xda426e47656f482743f983988688ea5c12c51b656913f4082fd6a30a526c43e9"
+      },
+      {
+        "latency_ms": 342.9288999999999,
+        "gas_used": 1079140,
+        "gas_price_wei": 1057642117,
+        "gas_cost_eth": 0.00114134391413938,
+        "gas_cost_gwei": 1141343.91413938,
+        "block_number": 22,
+        "tx_hash": "0x19f877b7d7ed2745d9008553b46e2553c3747153ed1c11419df8c090073dde5d"
+      }
+    ],
+    "addRecord": [
+      {
+        "latency_ms": 198.16089999999986,
+        "gas_used": 300978,
+        "gas_price_wei": 1044586983,
+        "gas_cost_eth": 0.000314397700969374,
+        "gas_cost_gwei": 314397.700969374,
+        "block_number": 24,
+        "tx_hash": "0x2433ca07cd4cc568f26fc09da4c520b6717ed3582cccf9ce441702c419a7abb3"
+      },
+      {
+        "latency_ms": 193.84270000000015,
+        "gas_used": 300978,
+        "gas_price_wei": 1029923141,
+        "gas_cost_eth": 0.000309984207131898,
+        "gas_cost_gwei": 309984.207131898,
+        "block_number": 27,
+        "tx_hash": "0x7e2dfa17c4b5f85dbace480f90adbac6e5bbe630496b9e9a88a3f91e5a837b61"
+      },
+      {
+        "latency_ms": 195.20799999999963,
+        "gas_used": 300978,
+        "gas_price_wei": 1020081968,
+        "gas_cost_eth": 0.000307022230564704,
+        "gas_cost_gwei": 307022.230564704,
+        "block_number": 30,
+        "tx_hash": "0xc46a479d65422da0b4690d7bceefd7c525c8dc9498d71847124bd8597f8864a9"
+      },
+      {
+        "latency_ms": 219.1366999999991,
+        "gas_used": 300978,
+        "gas_price_wei": 1013477378,
+        "gas_cost_eth": 0.000305034394275684,
+        "gas_cost_gwei": 305034.394275684,
+        "block_number": 33,
+        "tx_hash": "0x46a089fa5c86ffee8e3dafd2705c25a12972afda7bb4bb360925aa8ccd578b7f"
+      },
+      {
+        "latency_ms": 176.29510000000118,
+        "gas_used": 300978,
+        "gas_price_wei": 1009044916,
+        "gas_cost_eth": 0.000303700320727848,
+        "gas_cost_gwei": 303700.320727848,
+        "block_number": 36,
+        "tx_hash": "0xa922d4cb49c698c767c5af636bbb24f9637a01cf0ea7f1e90876d3be7b5f11c0"
+      },
+      {
+        "latency_ms": 176.66060000000107,
+        "gas_used": 300978,
+        "gas_price_wei": 1006070210,
+        "gas_cost_eth": 0.00030280499966538,
+        "gas_cost_gwei": 302804.99966538,
+        "block_number": 39,
+        "tx_hash": "0xe0cbe0caa89cd75d9dd6adc69aa8d32b29e08b02600880d0cf3c5c8c98ee9b3c"
+      },
+      {
+        "latency_ms": 201.39309999999932,
+        "gas_used": 300978,
+        "gas_price_wei": 1004073830,
+        "gas_cost_eth": 0.00030220413320574,
+        "gas_cost_gwei": 302204.13320574,
+        "block_number": 42,
+        "tx_hash": "0x8b97f8d6020e98909951d1cb1b100fb616a5ffa9c7cdfa662bc969bff9adcd17"
+      },
+      {
+        "latency_ms": 161.10889999999927,
+        "gas_used": 300978,
+        "gas_price_wei": 1002734024,
+        "gas_cost_eth": 0.000301800881075472,
+        "gas_cost_gwei": 301800.881075472,
+        "block_number": 45,
+        "tx_hash": "0xe32bb8df3b341e4ea7568ef7725bee0915dd3feac9f195d5d1f1fa623dadce55"
+      },
+      {
+        "latency_ms": 198.91879999999946,
+        "gas_used": 300978,
+        "gas_price_wei": 1001834854,
+        "gas_cost_eth": 0.000301530250687212,
+        "gas_cost_gwei": 301530.250687212,
+        "block_number": 48,
+        "tx_hash": "0x1d0a10eb432d184423c32fb8bd065ae8e786684191b0be33bd95f435884f32a0"
+      },
+      {
+        "latency_ms": 184.4331999999995,
+        "gas_used": 300978,
+        "gas_price_wei": 1001231406,
+        "gas_cost_eth": 0.000301348626115068,
+        "gas_cost_gwei": 301348.626115068,
+        "block_number": 51,
+        "tx_hash": "0xbb2cc6e79c9dc510c860a3e81adae43c5307b7f5ffde34a6e3d61ee50aadbe4f"
+      },
+      {
+        "latency_ms": 199.63760000000002,
+        "gas_used": 301002,
+        "gas_price_wei": 1000826420,
+        "gas_cost_eth": 0.00030125075407284,
+        "gas_cost_gwei": 301250.75407284,
+        "block_number": 54,
+        "tx_hash": "0x9dcc50191710312d47feac1f91b679901514a151bf7bbb65df34a210f5c35966"
+      },
+      {
+        "latency_ms": 173.02640000000065,
+        "gas_used": 301002,
+        "gas_price_wei": 1000554627,
+        "gas_cost_eth": 0.000301168943836254,
+        "gas_cost_gwei": 301168.943836254,
+        "block_number": 57,
+        "tx_hash": "0x998bb5e9adb48c14d4f643618171f2b7844ebc5d9e4edc3f844182ea5361efe9"
+      },
+      {
+        "latency_ms": 199.09819999999854,
+        "gas_used": 301002,
+        "gas_price_wei": 1000372222,
+        "gas_cost_eth": 0.000301114039566444,
+        "gas_cost_gwei": 301114.039566444,
+        "block_number": 60,
+        "tx_hash": "0xc2c804c0847993df0ba418921e79e0d3aa98257e6e2c5abb4f4275b57607dd37"
+      },
+      {
+        "latency_ms": 195.02330000000075,
+        "gas_used": 301002,
+        "gas_price_wei": 1000249806,
+        "gas_cost_eth": 0.000301077192105612,
+        "gas_cost_gwei": 301077.192105612,
+        "block_number": 63,
+        "tx_hash": "0x539fd8ea1d61ceb83978d2801b6afcf1dd4f2c3ae69071996abd4b0ab056b381"
+      },
+      {
+        "latency_ms": 220.28880000000026,
+        "gas_used": 301002,
+        "gas_price_wei": 1000167650,
+        "gas_cost_eth": 0.0003010524629853,
+        "gas_cost_gwei": 301052.4629853,
+        "block_number": 66,
+        "tx_hash": "0xfd433f3ddb123744857548f81fabde2297289629330203a246d27f3b35859b84"
+      },
+      {
+        "latency_ms": 190.85670000000027,
+        "gas_used": 301002,
+        "gas_price_wei": 1000112515,
+        "gas_cost_eth": 0.00030103586724003,
+        "gas_cost_gwei": 301035.86724003,
+        "block_number": 69,
+        "tx_hash": "0x017fce54b692e80076e3de4ac5781898e32d8d3e83d14d17f38040b671de551c"
+      },
+      {
+        "latency_ms": 186.8104000000003,
+        "gas_used": 301002,
+        "gas_price_wei": 1000075512,
+        "gas_cost_eth": 0.000301024729263024,
+        "gas_cost_gwei": 301024.729263024,
+        "block_number": 72,
+        "tx_hash": "0x73db04fa83c72f8bbd0294b5838310c95040467444cfc825f2410bb054fbffb7"
+      },
+      {
+        "latency_ms": 153.47179999999935,
+        "gas_used": 301002,
+        "gas_price_wei": 1000050679,
+        "gas_cost_eth": 0.000301017254480358,
+        "gas_cost_gwei": 301017.254480358,
+        "block_number": 75,
+        "tx_hash": "0x6fef2a4de7367c09823d600ac37c4992bfeec87a2a587288f5c76d393b04068a"
+      },
+      {
+        "latency_ms": 183.27649999999994,
+        "gas_used": 301002,
+        "gas_price_wei": 1000034012,
+        "gas_cost_eth": 0.000301012237680024,
+        "gas_cost_gwei": 301012.237680024,
+        "block_number": 78,
+        "tx_hash": "0xd4fc0858b6245be5d3f78bd342d34434103bd7ed69a769978b7461ea52dc6442"
+      },
+      {
+        "latency_ms": 155.37869999999748,
+        "gas_used": 301002,
+        "gas_price_wei": 1000022828,
+        "gas_cost_eth": 0.000301008871273656,
+        "gas_cost_gwei": 301008.871273656,
+        "block_number": 81,
+        "tx_hash": "0x5949f92e5ed3a458560172c63ae3639c7985ccf4941c4e2fa8301fc830cf8c0b"
+      },
+      {
+        "latency_ms": 172.22350000000006,
+        "gas_used": 301002,
+        "gas_price_wei": 1000015322,
+        "gas_cost_eth": 0.000301006611952644,
+        "gas_cost_gwei": 301006.611952644,
+        "block_number": 84,
+        "tx_hash": "0xf3fe86c5cbfc530083edee7505d0a0cb977733c6b73cd0eea5c33c37e9763df2"
+      },
+      {
+        "latency_ms": 220.27430000000095,
+        "gas_used": 301002,
+        "gas_price_wei": 1000010284,
+        "gas_cost_eth": 0.000301005095504568,
+        "gas_cost_gwei": 301005.095504568,
+        "block_number": 87,
+        "tx_hash": "0xbc3829d350a698bed9124c4c790c7bb6d2f9e8bdcdd813f37b6e92371534a585"
+      },
+      {
+        "latency_ms": 174.7599999999984,
+        "gas_used": 301002,
+        "gas_price_wei": 1000006903,
+        "gas_cost_eth": 0.000301004077816806,
+        "gas_cost_gwei": 301004.077816806,
+        "block_number": 90,
+        "tx_hash": "0xfb8078c70d95b2979c29ce87b41c2e63d89d1f2f6ab63b4784b6b8dc69bfba7f"
+      },
+      {
+        "latency_ms": 192.7561999999998,
+        "gas_used": 301002,
+        "gas_price_wei": 1000004634,
+        "gas_cost_eth": 0.000301003394843268,
+        "gas_cost_gwei": 301003.394843268,
+        "block_number": 93,
+        "tx_hash": "0x36db9048f6cce1269942e655b81260c3f9c45e0c19e90275ae5564fbe0e7e464"
+      },
+      {
+        "latency_ms": 147.52999999999884,
+        "gas_used": 301002,
+        "gas_price_wei": 1000003112,
+        "gas_cost_eth": 0.000301002936718224,
+        "gas_cost_gwei": 301002.936718224,
+        "block_number": 96,
+        "tx_hash": "0xcaf4708e0959425e889840fd621646b2828bba7e42d39f4b015122a955a02dff"
+      },
+      {
+        "latency_ms": 198.42339999999967,
+        "gas_used": 301002,
+        "gas_price_wei": 1000002089,
+        "gas_cost_eth": 0.000301002628793178,
+        "gas_cost_gwei": 301002.628793178,
+        "block_number": 99,
+        "tx_hash": "0x8ae8147986cd3455149c6b0b8c642da0a932fba9c5f41a31643aa0f1ca80c7d0"
+      },
+      {
+        "latency_ms": 165.85629999999946,
+        "gas_used": 301002,
+        "gas_price_wei": 1000001403,
+        "gas_cost_eth": 0.000301002422305806,
+        "gas_cost_gwei": 301002.422305806,
+        "block_number": 102,
+        "tx_hash": "0x683e44818717cd88359833017cd5f772c23d807d36c80970a91a9e70f9ec54fb"
+      },
+      {
+        "latency_ms": 199.35159999999814,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000943,
+        "gas_cost_eth": 0.000301002283844886,
+        "gas_cost_gwei": 301002.283844886,
+        "block_number": 105,
+        "tx_hash": "0xef56e30353637b2d08a6e9321e3f0865e4e13e3157beb78bcfdce553eb2e37f0"
+      },
+      {
+        "latency_ms": 176.9894000000022,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000634,
+        "gas_cost_eth": 0.000301002190835268,
+        "gas_cost_gwei": 301002.190835268,
+        "block_number": 108,
+        "tx_hash": "0x46433afb1a978ad28a07afad66e55209eeb12d15c8620c06eaa2116c9974b2f0"
+      },
+      {
+        "latency_ms": 182.67269999999917,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000427,
+        "gas_cost_eth": 0.000301002128527854,
+        "gas_cost_gwei": 301002.128527854,
+        "block_number": 111,
+        "tx_hash": "0xfdebde17dae91f0952a59f6a335f05ad8745c850ddd5043c3d20240be9fa0930"
+      },
+      {
+        "latency_ms": 175.40439999999944,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000288,
+        "gas_cost_eth": 0.000301002086688576,
+        "gas_cost_gwei": 301002.086688576,
+        "block_number": 114,
+        "tx_hash": "0xe8ca6ff72a68cfe7086bb0bec9a36e2bebda4b5778781f63bbacbe27917551cc"
+      },
+      {
+        "latency_ms": 187.64440000000104,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000195,
+        "gas_cost_eth": 0.00030100205869539,
+        "gas_cost_gwei": 301002.05869539,
+        "block_number": 117,
+        "tx_hash": "0xa9e4bed6b06fb995e56244413abc2dd7c6ca3eeec5d4fe76c6575da99260c360"
+      },
+      {
+        "latency_ms": 168.03629999999976,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000132,
+        "gas_cost_eth": 0.000301002039732264,
+        "gas_cost_gwei": 301002.039732264,
+        "block_number": 120,
+        "tx_hash": "0x9a2a8d981ed4df9b93aa717a51bb83d73394606df71b610eaae069007e5ce8f2"
+      },
+      {
+        "latency_ms": 195.90819999999803,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000090,
+        "gas_cost_eth": 0.00030100202709018,
+        "gas_cost_gwei": 301002.02709018,
+        "block_number": 123,
+        "tx_hash": "0x8804e144773c6a2291d5fccffe18c47a34463c4b9555d3387f731573df8570cc"
+      },
+      {
+        "latency_ms": 159.20750000000044,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000062,
+        "gas_cost_eth": 0.000301002018662124,
+        "gas_cost_gwei": 301002.018662124,
+        "block_number": 126,
+        "tx_hash": "0x1764be28f7b517f93b906ec0f2e27ed4114b874b51330799ebc753eaa7b1ac47"
+      },
+      {
+        "latency_ms": 174.1265999999996,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000043,
+        "gas_cost_eth": 0.000301002012943086,
+        "gas_cost_gwei": 301002.012943086,
+        "block_number": 129,
+        "tx_hash": "0x34580b1126a76db53ec62399cef4aa9d1699d1a321f76ec6e77585bcd598bdf4"
+      },
+      {
+        "latency_ms": 165.22119999999995,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000030,
+        "gas_cost_eth": 0.00030100200903006,
+        "gas_cost_gwei": 301002.00903006,
+        "block_number": 132,
+        "tx_hash": "0x40077f4c62d902c2208e4fe3291c408adb6eef9e95785757e8ba6ee2cbfbfd72"
+      },
+      {
+        "latency_ms": 180.83100000000195,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000022,
+        "gas_cost_eth": 0.000301002006622044,
+        "gas_cost_gwei": 301002.006622044,
+        "block_number": 135,
+        "tx_hash": "0x25712d40aae04c5c82d36982ad3659ff64cc50cf6b569b82b3fa785d438c6836"
+      },
+      {
+        "latency_ms": 182.89860000000044,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000016,
+        "gas_cost_eth": 0.000301002004816032,
+        "gas_cost_gwei": 301002.004816032,
+        "block_number": 138,
+        "tx_hash": "0xe36cf71ab9de42161f59cea7b5b722972adbe7e310724f800f6972e6083885cd"
+      },
+      {
+        "latency_ms": 185.1182000000008,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000013,
+        "gas_cost_eth": 0.000301002003913026,
+        "gas_cost_gwei": 301002.003913026,
+        "block_number": 141,
+        "tx_hash": "0x2823a916b7cffc3e875d72822dba9bbc523a106d867041ac94779f7f6db9851d"
+      },
+      {
+        "latency_ms": 185.95910000000003,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000010,
+        "gas_cost_eth": 0.00030100200301002,
+        "gas_cost_gwei": 301002.00301002,
+        "block_number": 144,
+        "tx_hash": "0x4e3132190c4c46c88dd16e1b41f3a3b236185eb182da3e86fd1a50fff1510bfb"
+      },
+      {
+        "latency_ms": 172.37339999999676,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 147,
+        "tx_hash": "0xe6feae7b8b95cea65db4de38045e341234b4d132e9c9f4457c652e5ae3a9b43d"
+      },
+      {
+        "latency_ms": 167.4574999999968,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 150,
+        "tx_hash": "0x16f281167f79e18b02919b0463e6820b93a469fb4f2f6c8155efabfd4039dc89"
+      },
+      {
+        "latency_ms": 202.1182000000008,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 153,
+        "tx_hash": "0xfa14288ad4bd306b1b3df599a53124d2ea9a0ea908ecefe8c5e447c5a6d10b6e"
+      },
+      {
+        "latency_ms": 165.83120000000054,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 156,
+        "tx_hash": "0x71e1b338a1f26c197a4360a7c932f9f032fa17f735f23e2ced1f14724ad9f962"
+      },
+      {
+        "latency_ms": 169.94059999999808,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 159,
+        "tx_hash": "0x6411754a13e2a085a6d7b398e962e6a745075a969af5129754e3b3c6b5507fea"
+      },
+      {
+        "latency_ms": 167.30729999999676,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 162,
+        "tx_hash": "0xe094d02cb528d7e008cdf5ca7183d5a7a1879e5f3c6bcc808094dcbf56666da1"
+      },
+      {
+        "latency_ms": 170.17899999999645,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 165,
+        "tx_hash": "0x15da068ed20d5e1bdc9dffd90458ef8127f7281e3da8eaeae732cd50c571cdda"
+      },
+      {
+        "latency_ms": 167.4421000000002,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 168,
+        "tx_hash": "0x22561cf9f1b43a7bcca4ec6eff30eea4c1881d70314ff6649f1b3e172668df23"
+      },
+      {
+        "latency_ms": 189.3787999999986,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 171,
+        "tx_hash": "0x1f95606fbf5360a1eb1740de94506379d658fa35aa16d4fdd31f0bb8c79d3133"
+      },
+      {
+        "latency_ms": 164.32070000000385,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 174,
+        "tx_hash": "0xf531e995caca1b106ba75d10499cbbf60322ab0e9a1aad0cfc13145249a128b5"
+      },
+      {
+        "latency_ms": 183.05329999999958,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 177,
+        "tx_hash": "0xf634cabf32b5e073f84435f06371bbfb90fbbdd07da9021c7d7ddf8d364d5fa9"
+      },
+      {
+        "latency_ms": 172.98949999999604,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 180,
+        "tx_hash": "0x3a73cf0fddb064de31606a043f31ec687960d7158863205de0f7ce554ce7bf96"
+      },
+      {
+        "latency_ms": 168.84489999999641,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 183,
+        "tx_hash": "0xb11e23e81eb8b084bfe5cc923c60543a0e8941f74e8e81293c7b88af38ac1d13"
+      },
+      {
+        "latency_ms": 184.82510000000184,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 186,
+        "tx_hash": "0x58efff3ac0f3359339ed8301c5f7cf1a67e1e0f29fe73e5149756c3bda851eab"
+      },
+      {
+        "latency_ms": 197.83190000000468,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 189,
+        "tx_hash": "0x177f1a89977a1d04747cdcd671aa8286c1df28a4e2a864602bd75d86297de5c6"
+      },
+      {
+        "latency_ms": 198.9838000000018,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 192,
+        "tx_hash": "0x354e4d91531638d6429dc0f8401a0996086f5cad82a7a60fe6e6d660150890c7"
+      },
+      {
+        "latency_ms": 200.35489999999845,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 195,
+        "tx_hash": "0x6850d942216f458e87f612ee3bf53bca12dc0967b45eff1839473319f091b9cd"
+      },
+      {
+        "latency_ms": 182.23829999999725,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 198,
+        "tx_hash": "0xe62eaf5194d9c460aeb7955864d670112c7e99aca06f360de91a5286ec902e1e"
+      },
+      {
+        "latency_ms": 213.66449999999895,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 201,
+        "tx_hash": "0xc540b152a7032d10943289a9810283df5feca7366b154a28498a879496637068"
+      },
+      {
+        "latency_ms": 164.71639999999752,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 204,
+        "tx_hash": "0xb9da2808c0f63e30d0fe17b0f671b8560e3324326c95fe3e3fa9a99a700ba8a2"
+      },
+      {
+        "latency_ms": 210.96229999999923,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 207,
+        "tx_hash": "0xe2123242b38bcb5bc7a76362abbebf6e2a70b76724d00d26a4bbef490b71d781"
+      },
+      {
+        "latency_ms": 183.43149999999878,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 210,
+        "tx_hash": "0xe11157b2568243c51e8e463fb8be7f5edda8c1b26515cd98d313a08fd7af3213"
+      },
+      {
+        "latency_ms": 207.6791000000012,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 213,
+        "tx_hash": "0xc596ec374ed0f7419d5b10d7d63dfadd5da70ef73b8c4a8e6050c3982bd21373"
+      },
+      {
+        "latency_ms": 183.4195000000036,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 216,
+        "tx_hash": "0xcc8ecd56eb03a75ef7f052f16e98043ff77c901c18c6cd66c1451f81ddb7b204"
+      },
+      {
+        "latency_ms": 153.1993999999977,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 219,
+        "tx_hash": "0xb77452c12ec3043b0bd7ac0724def0a86c7c79527987f8b6f50b76c6c4f50e05"
+      },
+      {
+        "latency_ms": 167.691899999998,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 222,
+        "tx_hash": "0x2cd8e2b40a8f4ab33c6cca8b6c8b5d9a3220a540b3580b5c80201a73b617f987"
+      },
+      {
+        "latency_ms": 174.71860000000015,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 225,
+        "tx_hash": "0xa4906cf1ceab132cb6e813bb1a1a7b6b1f9d0620442aec18799d7b2e462fe035"
+      },
+      {
+        "latency_ms": 135.33350000000064,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 228,
+        "tx_hash": "0x0d0e31405e2219d3bfbba15f174a18bb89a0957cdedbf06af96bd2094a91c9a4"
+      },
+      {
+        "latency_ms": 195.81520000000455,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 231,
+        "tx_hash": "0x25cb2993d95a8e3eda2e4e7d9b488d724bc47f2eeb04f10815efad5680bdaad6"
+      },
+      {
+        "latency_ms": 196.20440000000235,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 234,
+        "tx_hash": "0x4f1fae30255b6636abbfd598a824b52f6b13714bb5309fae440c74dc5686f3ad"
+      },
+      {
+        "latency_ms": 191.6267000000007,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 237,
+        "tx_hash": "0xb42d44a635292bd0facd37b3b3e5f59576fba857704784c312721a23a952688a"
+      },
+      {
+        "latency_ms": 166.6854999999996,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 240,
+        "tx_hash": "0x4ebb34e406c9ae7a28ba1657643d9eb57a4b8355c57ddee3f69a972299111236"
+      },
+      {
+        "latency_ms": 197.71259999999893,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 243,
+        "tx_hash": "0x6f48a8eb159a4be1a455b9a2042722477b4c5ab71019751a1570e07308ba467e"
+      },
+      {
+        "latency_ms": 168.6189000000013,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 246,
+        "tx_hash": "0x4c5d9d3f9d978b5fab69ba879b81956ba9d9d0dc331d3760c0d57b535f4ab884"
+      },
+      {
+        "latency_ms": 180.20219999999972,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 249,
+        "tx_hash": "0x98d741cb5250b3cfcbd38d3c9f44279cb6585562d57f89be141d7cbb43ddf14e"
+      },
+      {
+        "latency_ms": 215.05709999999817,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 252,
+        "tx_hash": "0xbeae600de2286d35b5d92e8cfdd3a126ea3e9d7a85cddb25fc7a63b1744507bd"
+      },
+      {
+        "latency_ms": 183.39319999999861,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 255,
+        "tx_hash": "0xf9dbd2ef05bad252fbfb9fbe4dfad9fe2878f00445076687a72b87cc02156f23"
+      },
+      {
+        "latency_ms": 206.90939999999682,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 258,
+        "tx_hash": "0xf63592259a176f2c5ee6ae13c32b8b6518d5c37b3a08f6b65f13b409c800a7d1"
+      },
+      {
+        "latency_ms": 150.84640000000218,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 261,
+        "tx_hash": "0x9d8f7999f55c5eaf9f75ba54a08eb7b9eb808dd76574977d4bae70ba984db989"
+      },
+      {
+        "latency_ms": 195.35659999999916,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 264,
+        "tx_hash": "0x76d2bb95ba3942e6770f0d88bf7e3e1063cf4b3c558606165376e7b23415de94"
+      },
+      {
+        "latency_ms": 179.25390000000334,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 267,
+        "tx_hash": "0x1faed4e3d20b719ece356bc63a5e3600314a803ef1fac7032f021f9c385f6afd"
+      },
+      {
+        "latency_ms": 171.9065999999948,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 270,
+        "tx_hash": "0x3233f9178bff082107ffd387324761dfa7a92ef592961d349c3ac67c4362a31e"
+      },
+      {
+        "latency_ms": 183.43160000000353,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 273,
+        "tx_hash": "0xe00d4dbf1d3e6288d5cd07bd3e2b49a19d81f8757c887e45f9be9765de0a0f56"
+      },
+      {
+        "latency_ms": 198.7482999999993,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 276,
+        "tx_hash": "0xd4d2c65076c3e6fa2788ede7293e7400467ef58164f03ab661fcac304eff5eb9"
+      },
+      {
+        "latency_ms": 148.92250000000058,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 279,
+        "tx_hash": "0x8a6ac2f7ee137630cf6710598ee142ce0a6a73d58aa979c51569c67a8bcfd201"
+      },
+      {
+        "latency_ms": 187.46860000000015,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 282,
+        "tx_hash": "0x20e72da669b464b442267c6664ca40f203e13374762b6ffb1c33932cf70c8d9c"
+      },
+      {
+        "latency_ms": 188.43209999999817,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 285,
+        "tx_hash": "0xf5055f1d615ad15d9d717d9a55d529a52789fd51f81211528947b9dfa40f5ef4"
+      },
+      {
+        "latency_ms": 167.39600000000064,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 288,
+        "tx_hash": "0xc381334632b61bcaeae9bafa02df022d6c3163595881a6cd37555763b22f71ea"
+      },
+      {
+        "latency_ms": 151.71340000000055,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 291,
+        "tx_hash": "0xa3182a6dc75f5638bd50b4f1a2be5fc147cbeed0453fc9187e292efdf31fe2b9"
+      },
+      {
+        "latency_ms": 189.26729999999952,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 294,
+        "tx_hash": "0xc36ba16353d717133c1dab38e49afd7cc34436d2f24dd6939ee18a0b46d77702"
+      },
+      {
+        "latency_ms": 171.8527000000031,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 297,
+        "tx_hash": "0xba25639104d46300466bfad19af7cb59eb075a4faa1f044019df2056ab80d437"
+      },
+      {
+        "latency_ms": 183.7716999999975,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 300,
+        "tx_hash": "0xc6e74dd3c6c6a487778daca0990717e432131aec360b29391781d953c2a8bcb1"
+      },
+      {
+        "latency_ms": 158.4878000000026,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 303,
+        "tx_hash": "0xc3aa52c90754b5a21793e02fe3827a081a27c8826e7fd6c43f3dd5ebc44dd0f2"
+      },
+      {
+        "latency_ms": 184.23249999999825,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 306,
+        "tx_hash": "0x4d24d9da87c26189f89dda2b5488260626ae388a5ef78ddbbca7f59b44646ecd"
+      },
+      {
+        "latency_ms": 182.36789999999746,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 309,
+        "tx_hash": "0xce6f8bdba8cde8a2cf3736a585952c60b1ea159c4544cce00c738ce48df23c84"
+      },
+      {
+        "latency_ms": 181.86260000000038,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 312,
+        "tx_hash": "0x910eaaa4e04ce201e63406d07d136f5dd21f3dc59a2d472e728de6c1e6ac1bbe"
+      },
+      {
+        "latency_ms": 165.32679999999527,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 315,
+        "tx_hash": "0x4b47db50a3e30a2c7a7ab515b0782c4a72bb66454d452316e526d6480056d2f3"
+      },
+      {
+        "latency_ms": 167.0902999999962,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 318,
+        "tx_hash": "0xba7502a7baca793143d23148d23c1235c94cadfd1532b26a2d5975594a456b69"
+      },
+      {
+        "latency_ms": 173.174500000001,
+        "gas_used": 301002,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000301002002408016,
+        "gas_cost_gwei": 301002.002408016,
+        "block_number": 321,
+        "tx_hash": "0x16a2eacc1889bf6f6c818cf87666f641d3befd01fd7e5f02e5cb59d03da42149"
+      }
+    ],
+    "grantAccess": [
+      {
+        "latency_ms": 184.82830000000013,
+        "gas_used": 47933,
+        "gas_price_wei": 1039069526,
+        "gas_cost_eth": 0.000049805719589758,
+        "gas_cost_gwei": 49805.719589758,
+        "block_number": 25,
+        "tx_hash": "0x75105a95ce9475f5aa5fbecc2f7f1afd5041f4ef2a663c41d48c804777870f19"
+      },
+      {
+        "latency_ms": 191.58040000000074,
+        "gas_used": 47933,
+        "gas_price_wei": 1026220275,
+        "gas_cost_eth": 0.000049189816441575,
+        "gas_cost_gwei": 49189.816441575,
+        "block_number": 28,
+        "tx_hash": "0x172ad6ebf6e1a92be93838d80b6559c9a5f9555d425c7ecd6f94d551a0e5ff7b"
+      },
+      {
+        "latency_ms": 153.36879999999928,
+        "gas_used": 47933,
+        "gas_price_wei": 1017596907,
+        "gas_cost_eth": 0.000048776472543231,
+        "gas_cost_gwei": 48776.472543231,
+        "block_number": 31,
+        "tx_hash": "0x6bfdb0adc9f08f690fa79e23c4693a6bda01fb5815b7ab90be6abfd299285a81"
+      },
+      {
+        "latency_ms": 197.1911999999993,
+        "gas_used": 47933,
+        "gas_price_wei": 1011809608,
+        "gas_cost_eth": 0.000048499069940264,
+        "gas_cost_gwei": 48499.069940264,
+        "block_number": 34,
+        "tx_hash": "0x0afe71776db0523d63b39d86de837da8a8a84d0d949eb80b4cd16e6e472613b0"
+      },
+      {
+        "latency_ms": 166.39980000000105,
+        "gas_used": 47933,
+        "gas_price_wei": 1007925645,
+        "gas_cost_eth": 0.000048312899941785,
+        "gas_cost_gwei": 48312.899941785,
+        "block_number": 37,
+        "tx_hash": "0xa5c396f332f5ca2a6f72ee85f9b0512ac6059ae5f860da44ef2367a5bc7a53b3"
+      },
+      {
+        "latency_ms": 199.8693000000003,
+        "gas_used": 47933,
+        "gas_price_wei": 1005319047,
+        "gas_cost_eth": 0.000048187957879851,
+        "gas_cost_gwei": 48187.957879851,
+        "block_number": 40,
+        "tx_hash": "0xc66f9978050ad28ecd824ee7d0c496a67edbd820a43d019fbd43a6ba5a6a6011"
+      },
+      {
+        "latency_ms": 169.1810999999998,
+        "gas_used": 47933,
+        "gas_price_wei": 1003569711,
+        "gas_cost_eth": 0.000048104106957363,
+        "gas_cost_gwei": 48104.106957363,
+        "block_number": 43,
+        "tx_hash": "0xa3d66941e571294e96c7c239ad3c583d4209feb25fc775c02b23605d3cb56ede"
+      },
+      {
+        "latency_ms": 197.11369999999988,
+        "gas_used": 47933,
+        "gas_price_wei": 1002395700,
+        "gas_cost_eth": 0.0000480478330881,
+        "gas_cost_gwei": 48047.8330881,
+        "block_number": 46,
+        "tx_hash": "0xb1367f5662a483cb33df4701d059158f69713be7b220d7410248dfc715cab27e"
+      },
+      {
+        "latency_ms": 166.42289999999957,
+        "gas_used": 47933,
+        "gas_price_wei": 1001607799,
+        "gas_cost_eth": 0.000048010066629467,
+        "gas_cost_gwei": 48010.066629467,
+        "block_number": 49,
+        "tx_hash": "0x724d4048a3915fd63da90b304c560683222093df4729d1bdbacc36f3c146ac51"
+      },
+      {
+        "latency_ms": 167.3703999999998,
+        "gas_used": 47933,
+        "gas_price_wei": 1001079025,
+        "gas_cost_eth": 0.000047984720905325,
+        "gas_cost_gwei": 47984.720905325,
+        "block_number": 52,
+        "tx_hash": "0x6b947688aefc2f3a84ebb38126a12972709c7399fca49c5728e43072a70dae0e"
+      },
+      {
+        "latency_ms": 167.88860000000022,
+        "gas_used": 47945,
+        "gas_price_wei": 1000724154,
+        "gas_cost_eth": 0.00004797971956353,
+        "gas_cost_gwei": 47979.71956353,
+        "block_number": 55,
+        "tx_hash": "0x99d09417e5c1fafae54ff7521ffd7c9cf3a8eb3ab163a148482c24c5552da10a"
+      },
+      {
+        "latency_ms": 163.98180000000139,
+        "gas_used": 47945,
+        "gas_price_wei": 1000485995,
+        "gas_cost_eth": 0.000047968301030275,
+        "gas_cost_gwei": 47968.301030275,
+        "block_number": 58,
+        "tx_hash": "0x9cfff39ae315bba61e0ea7cdd457368889dbbbc13316f67d60cd4ffcce6eb934"
+      },
+      {
+        "latency_ms": 171.10349999999926,
+        "gas_used": 47945,
+        "gas_price_wei": 1000326162,
+        "gas_cost_eth": 0.00004796063783709,
+        "gas_cost_gwei": 47960.63783709,
+        "block_number": 61,
+        "tx_hash": "0xe753138e87895490f4fefd6df5d26ce6a9d735923ed586b5c31ecc519031db30"
+      },
+      {
+        "latency_ms": 189.02750000000015,
+        "gas_used": 47945,
+        "gas_price_wei": 1000218894,
+        "gas_cost_eth": 0.00004795549487283,
+        "gas_cost_gwei": 47955.49487283,
+        "block_number": 64,
+        "tx_hash": "0xca257f2a563bec986f7d33c6bd2bf12db8f36f6d2d65acdc0b5356e375d24f1e"
+      },
+      {
+        "latency_ms": 185.3104000000003,
+        "gas_used": 47945,
+        "gas_price_wei": 1000146905,
+        "gas_cost_eth": 0.000047952043360225,
+        "gas_cost_gwei": 47952.043360225,
+        "block_number": 67,
+        "tx_hash": "0x55f38bc8e5579491907da93f1157205a4fdedf498f587b959fd4e53c8dac294b"
+      },
+      {
+        "latency_ms": 201.05849999999919,
+        "gas_used": 47945,
+        "gas_price_wei": 1000098592,
+        "gas_cost_eth": 0.00004794972699344,
+        "gas_cost_gwei": 47949.72699344,
+        "block_number": 70,
+        "tx_hash": "0x8cf58012d62d864376fe053b6a5cda6f19fd4905d4c5720b63d68b5ce8f46587"
+      },
+      {
+        "latency_ms": 167.52950000000055,
+        "gas_used": 47945,
+        "gas_price_wei": 1000066168,
+        "gas_cost_eth": 0.00004794817242476,
+        "gas_cost_gwei": 47948.17242476,
+        "block_number": 73,
+        "tx_hash": "0x71f6f8b39460a01f21c468e7f957a12666d15c4301fd4d70f29fc5035774442f"
+      },
+      {
+        "latency_ms": 184.94440000000031,
+        "gas_used": 47945,
+        "gas_price_wei": 1000044408,
+        "gas_cost_eth": 0.00004794712914156,
+        "gas_cost_gwei": 47947.12914156,
+        "block_number": 76,
+        "tx_hash": "0x09b568360f9248d2656e4b0b1d4d63b776d45eaa73cad9ea511830d8902425bd"
+      },
+      {
+        "latency_ms": 159.10250000000087,
+        "gas_used": 47945,
+        "gas_price_wei": 1000029804,
+        "gas_cost_eth": 0.00004794642895278,
+        "gas_cost_gwei": 47946.42895278,
+        "block_number": 79,
+        "tx_hash": "0x80a6b8a55f70eab3163ff662c40bb4fbb5b3227a1505fd717af73478ca1c930e"
+      },
+      {
+        "latency_ms": 200.0736999999972,
+        "gas_used": 47945,
+        "gas_price_wei": 1000020004,
+        "gas_cost_eth": 0.00004794595909178,
+        "gas_cost_gwei": 47945.95909178,
+        "block_number": 82,
+        "tx_hash": "0x9edd89af85f1bddb972212d5ce28c6a8074d03243d0bbd7467f7b04bda13d7bc"
+      },
+      {
+        "latency_ms": 227.0537000000004,
+        "gas_used": 47945,
+        "gas_price_wei": 1000013426,
+        "gas_cost_eth": 0.00004794564370957,
+        "gas_cost_gwei": 47945.64370957,
+        "block_number": 85,
+        "tx_hash": "0x3c8beb445dc3953d905976e73027c214fe3ae25edaec54103da50b2bb2f136f9"
+      },
+      {
+        "latency_ms": 158.4403999999995,
+        "gas_used": 47945,
+        "gas_price_wei": 1000009012,
+        "gas_cost_eth": 0.00004794543208034,
+        "gas_cost_gwei": 47945.43208034,
+        "block_number": 88,
+        "tx_hash": "0x46f46e1a6d168cda517b13fedfc99efaac8e6c871dfe36fbb501d82ed1e49388"
+      },
+      {
+        "latency_ms": 165.85359999999855,
+        "gas_used": 47945,
+        "gas_price_wei": 1000006049,
+        "gas_cost_eth": 0.000047945290019305,
+        "gas_cost_gwei": 47945.290019305,
+        "block_number": 91,
+        "tx_hash": "0xd41364a053212d546ff44b95a0b52ee747315e96c3e2feefa84fd3f5634ff690"
+      },
+      {
+        "latency_ms": 154.52440000000206,
+        "gas_used": 47945,
+        "gas_price_wei": 1000004061,
+        "gas_cost_eth": 0.000047945194704645,
+        "gas_cost_gwei": 47945.194704645,
+        "block_number": 94,
+        "tx_hash": "0x584f86866085031c8a92271bc30f0cff5b014498c5d87e4733fbe32b16051bdd"
+      },
+      {
+        "latency_ms": 168.67069999999876,
+        "gas_used": 47945,
+        "gas_price_wei": 1000002727,
+        "gas_cost_eth": 0.000047945130746015,
+        "gas_cost_gwei": 47945.130746015,
+        "block_number": 97,
+        "tx_hash": "0x4d0b00d6f501e310135aee0d612c2094522cfa4a36b8dc3df46acaef4bdbb57f"
+      },
+      {
+        "latency_ms": 151.8192999999992,
+        "gas_used": 47945,
+        "gas_price_wei": 1000001831,
+        "gas_cost_eth": 0.000047945087787295,
+        "gas_cost_gwei": 47945.087787295,
+        "block_number": 100,
+        "tx_hash": "0xa07d38238c841bee72a425eeeb276e4ee0a9bb3f78dd8c9abb620ad115c07d04"
+      },
+      {
+        "latency_ms": 183.00109999999768,
+        "gas_used": 47945,
+        "gas_price_wei": 1000001230,
+        "gas_cost_eth": 0.00004794505897235,
+        "gas_cost_gwei": 47945.05897235,
+        "block_number": 103,
+        "tx_hash": "0x5aeaa758665314486920754e1fc41a767bf47bea6349da83a7c4b68c6fddf830"
+      },
+      {
+        "latency_ms": 167.8086000000003,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000827,
+        "gas_cost_eth": 0.000047945039650515,
+        "gas_cost_gwei": 47945.039650515,
+        "block_number": 106,
+        "tx_hash": "0x8f6f6f7f4f27fb910cefba3d93a58b28e90d221bc66b8c6c154b3d351e5c448f"
+      },
+      {
+        "latency_ms": 158.89880000000267,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000556,
+        "gas_cost_eth": 0.00004794502665742,
+        "gas_cost_gwei": 47945.02665742,
+        "block_number": 109,
+        "tx_hash": "0x7dfda4fe031ece5460cca4d353e1d18343d4b71dfa7feb452f1319cbfbe48d5b"
+      },
+      {
+        "latency_ms": 168.95000000000073,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000375,
+        "gas_cost_eth": 0.000047945017979375,
+        "gas_cost_gwei": 47945.017979375,
+        "block_number": 112,
+        "tx_hash": "0x4e29907c966815d6b8ba9ef31568b7a6f6e8a5b0dfbbed05ff71b422075bcd05"
+      },
+      {
+        "latency_ms": 188.6241000000009,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000253,
+        "gas_cost_eth": 0.000047945012130085,
+        "gas_cost_gwei": 47945.012130085,
+        "block_number": 115,
+        "tx_hash": "0xbb266d052edb4df71130db6ac51183ec2dc502ceac798d842cebbb71fadb5460"
+      },
+      {
+        "latency_ms": 150.14530000000013,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000171,
+        "gas_cost_eth": 0.000047945008198595,
+        "gas_cost_gwei": 47945.008198595,
+        "block_number": 118,
+        "tx_hash": "0x5199a05128720931b0bbbbd94f8f259e9cdfd927332daec5ac619c8d020c29cf"
+      },
+      {
+        "latency_ms": 163.1880999999994,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000116,
+        "gas_cost_eth": 0.00004794500556162,
+        "gas_cost_gwei": 47945.00556162,
+        "block_number": 121,
+        "tx_hash": "0x51ed47858cbee184879b47e275357e503d94484da21bcae37b687c61f6ccda12"
+      },
+      {
+        "latency_ms": 159.9828000000016,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000079,
+        "gas_cost_eth": 0.000047945003787655,
+        "gas_cost_gwei": 47945.003787655,
+        "block_number": 124,
+        "tx_hash": "0xe9a99045a79f3703cd1e16eb74d20329f3a16b1413a66f7bd5182a77ea557e59"
+      },
+      {
+        "latency_ms": 165.92380000000048,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000055,
+        "gas_cost_eth": 0.000047945002636975,
+        "gas_cost_gwei": 47945.002636975,
+        "block_number": 127,
+        "tx_hash": "0x87b3c9ee75025c37f7d76b3d88b63642f806c94cfc8e03ea235cd2ec9dc476b1"
+      },
+      {
+        "latency_ms": 150.22179999999935,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000038,
+        "gas_cost_eth": 0.00004794500182191,
+        "gas_cost_gwei": 47945.00182191,
+        "block_number": 130,
+        "tx_hash": "0x13eef86072bd57ac8b17ff49a88a67a16389965f7c7f8dab6ca985a33c0ad7cb"
+      },
+      {
+        "latency_ms": 152.10410000000047,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000027,
+        "gas_cost_eth": 0.000047945001294515,
+        "gas_cost_gwei": 47945.001294515,
+        "block_number": 133,
+        "tx_hash": "0xfc9a19ad0afdc188b46dbb5439eebdef023ed0c1026ba1cec6aa52bd2281aaad"
+      },
+      {
+        "latency_ms": 153.8804999999993,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000020,
+        "gas_cost_eth": 0.0000479450009589,
+        "gas_cost_gwei": 47945.0009589,
+        "block_number": 136,
+        "tx_hash": "0xc329074170c8eee945b737c74dd205f8624a25785480743f99e03b039f42dff6"
+      },
+      {
+        "latency_ms": 154.8338999999978,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000015,
+        "gas_cost_eth": 0.000047945000719175,
+        "gas_cost_gwei": 47945.000719175,
+        "block_number": 139,
+        "tx_hash": "0x5d5ae1b2bee7e1174600fe98b7434fb57e152ac462df3dd4868bacc8712561a2"
+      },
+      {
+        "latency_ms": 135.93290000000343,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000012,
+        "gas_cost_eth": 0.00004794500057534,
+        "gas_cost_gwei": 47945.00057534,
+        "block_number": 142,
+        "tx_hash": "0xbc078c783183212f6147a80e77f50d5a8f7df21d9e524594c48051932d3c70e3"
+      },
+      {
+        "latency_ms": 195.75729999999749,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000009,
+        "gas_cost_eth": 0.000047945000431505,
+        "gas_cost_gwei": 47945.000431505,
+        "block_number": 145,
+        "tx_hash": "0x56c1b6b24d2ff9ef832a393b234d93b48e6d9b266b7e56a95aeac750983c5bab"
+      },
+      {
+        "latency_ms": 167.3845999999976,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 148,
+        "tx_hash": "0x1b1c63f566e3dbb927f8f56c25a5f58c9b20054bab2e829d16887a80cc0b9ca1"
+      },
+      {
+        "latency_ms": 185.8787999999986,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 151,
+        "tx_hash": "0x56532df3891d19208cb90d27886414221d08e5c96ad21de32d5b93d64f6e074e"
+      },
+      {
+        "latency_ms": 181.71489999999903,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 154,
+        "tx_hash": "0xd5b3cf2465b1362fdc648bc4acedf4e996c65f78bdb90075071ab12f202774ae"
+      },
+      {
+        "latency_ms": 184.63890000000174,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 157,
+        "tx_hash": "0x28719ce3ce3591a25ce06c42c4d2b72a9948492b7b08721405144cb0c01ad93c"
+      },
+      {
+        "latency_ms": 135.80249999999796,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 160,
+        "tx_hash": "0xae656f62255db7239b1e7be959496ec8a2d0527d096fd5ecff098f8342039d62"
+      },
+      {
+        "latency_ms": 184.441899999998,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 163,
+        "tx_hash": "0x272a11a05e8228b1593c67149056370c64e0b1387792063e94a1518ad88e776a"
+      },
+      {
+        "latency_ms": 150.91010000000097,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 166,
+        "tx_hash": "0xf3581e93f1cf5c9a91fe161a9a1aa5a3584b1546f4fb3d1df2a5bd3680cda1b5"
+      },
+      {
+        "latency_ms": 180.4902000000002,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 169,
+        "tx_hash": "0x51b17a152efe6dc96a515ec19bddad016dd3f6ce300bbcabf575b3efa7755562"
+      },
+      {
+        "latency_ms": 151.26540000000386,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 172,
+        "tx_hash": "0x0cb1e6614d7afa623c1fa9602686f99fd70094dfd962caf0822851cecfb21df0"
+      },
+      {
+        "latency_ms": 197.949099999998,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 175,
+        "tx_hash": "0x1ff4ea36979bf83b60ec7f443f59f7170adb9da2595bcc7bc629aabbe5ae757c"
+      },
+      {
+        "latency_ms": 158.54609999999957,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 178,
+        "tx_hash": "0xef923782f3e2149c37d6ffc240ec35bf5d1996d9122932b9f9b158ef5ea048e0"
+      },
+      {
+        "latency_ms": 179.3249999999971,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 181,
+        "tx_hash": "0x83e6e8ad4a02d69f3441df53ee29978ef0b7ea08a559b4831dc68d664fe7fdd5"
+      },
+      {
+        "latency_ms": 148.36989999999787,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 184,
+        "tx_hash": "0xbcda979100823311668ce81fe75fd327199243399195bdfcf3431c5f7390bb79"
+      },
+      {
+        "latency_ms": 179.41079999999783,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 187,
+        "tx_hash": "0xc430931a6385e606c90615a16d70dd1b3507aeabc77e566e78802a3d10a7e81b"
+      },
+      {
+        "latency_ms": 167.7468000000008,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 190,
+        "tx_hash": "0x44ab65322969ecf1d1230334a1d5ee4a6f7525e9e59105c28fb640b77db19aeb"
+      },
+      {
+        "latency_ms": 200.0121999999974,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 193,
+        "tx_hash": "0x2bd5e985dfdc2494641884f99f0fa1c1817c112faf32715847e8b409dc5af14e"
+      },
+      {
+        "latency_ms": 166.94770000000426,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 196,
+        "tx_hash": "0xc25f0803333a33236546396be44b03ef06f6e6617a8cc83ed05fc965da232847"
+      },
+      {
+        "latency_ms": 180.5535000000018,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 199,
+        "tx_hash": "0x45b59c820d317db79e71e95caef35bcf64053954800c035b3eac03a3c5043040"
+      },
+      {
+        "latency_ms": 158.3770000000004,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 202,
+        "tx_hash": "0xb86619e487cc3cb04371af92d810baf27d7a1b47f8a2754309320ce949edb5c2"
+      },
+      {
+        "latency_ms": 169.3417999999947,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 205,
+        "tx_hash": "0xb77bd0dc18a7282f32a4bfa216ff2eabf22b36836551dfe110be4c9fc407e869"
+      },
+      {
+        "latency_ms": 160.1464000000051,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 208,
+        "tx_hash": "0x1c19353e6de496be5b203232229168807369220f735a872cee0736de4a7506f3"
+      },
+      {
+        "latency_ms": 179.1929999999993,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 211,
+        "tx_hash": "0x3663620705afb02706445078fa7132a2434dcc8ec01567b5f05c784c346328ce"
+      },
+      {
+        "latency_ms": 165.5074999999997,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 214,
+        "tx_hash": "0x1c0549ed0bf909e0978d220bebc1aa451066ea9117118e8739479f1f081bbf62"
+      },
+      {
+        "latency_ms": 163.63739999999962,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 217,
+        "tx_hash": "0x8df01d161d8b9722dc7a331efbdfa6498a04d6dff1af1147030aa27ab6b0b53c"
+      },
+      {
+        "latency_ms": 119.98969999999827,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 220,
+        "tx_hash": "0xcfb316f9c3033343fad543cddbbe61aeabf797c5a1097dc391cba6dbd85457aa"
+      },
+      {
+        "latency_ms": 177.3758999999991,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 223,
+        "tx_hash": "0x4929e236110ce1177c842664a988c6c07ed511f5506e385ada99fe9d9c9e9853"
+      },
+      {
+        "latency_ms": 148.21699999999691,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 226,
+        "tx_hash": "0x80a77e0cb33feb2ba7744eabef64b870437aac332b14c3c630f4b03185a101cf"
+      },
+      {
+        "latency_ms": 143.5697,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 229,
+        "tx_hash": "0x519e3c02bf8dfd7bccee99b53e61128392fd446cd7ba496c09faaf14b65fbf78"
+      },
+      {
+        "latency_ms": 156.14749999999913,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 232,
+        "tx_hash": "0xb269dbfed3807b307cea283f230a974bd03bd0805e80c17edfe60557bc251250"
+      },
+      {
+        "latency_ms": 181.39919999999984,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 235,
+        "tx_hash": "0x2608f2451069f61906a7edec7a6cf759f3fe9208a760deea14e69d83496764b4"
+      },
+      {
+        "latency_ms": 151.17679999999382,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 238,
+        "tx_hash": "0x5b12f2b15e7af7d20056167373e74716787a9cd959d2fcf94326d0c6c054da64"
+      },
+      {
+        "latency_ms": 197.0558000000019,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 241,
+        "tx_hash": "0x40cc59094062fd3b785e79094fa7e9ceba7a904c3d88c8c8784b8910ac405557"
+      },
+      {
+        "latency_ms": 168.59960000000137,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 244,
+        "tx_hash": "0x409a9eccd41971f8a40ab844ed3412438fa09ce94a2fd5f5124ada6b4a21d0d0"
+      },
+      {
+        "latency_ms": 173.8599000000031,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 247,
+        "tx_hash": "0xadf36010e78248043e263a59fcfe6f25f8457c4d41eb205572d6b9dd919eb096"
+      },
+      {
+        "latency_ms": 136.58310000000347,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 250,
+        "tx_hash": "0x160adb30c53b34ac07c0191ccfc5e136f1cfef7a402289e2ac85f86dd7290809"
+      },
+      {
+        "latency_ms": 137.29359999999724,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 253,
+        "tx_hash": "0xd5f72c1cc3a7773a050cc63b07d65f5a841c3aa9b254da52b17f755accb1d49b"
+      },
+      {
+        "latency_ms": 164.10900000000402,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 256,
+        "tx_hash": "0xe463ecc43aaef008292704a68941d1fbe049edc1f1ebc7fbb3b18f609f42d100"
+      },
+      {
+        "latency_ms": 165.09939999999915,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 259,
+        "tx_hash": "0x4be827ecdc007dac0eddc213510400eb00eec11e5df1d48bd59b2beb5259483b"
+      },
+      {
+        "latency_ms": 192.34979999999632,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 262,
+        "tx_hash": "0x35b395ebf4192166b8787b464ac35fd4c52d27e2bb9da3ccd97bac9333b18669"
+      },
+      {
+        "latency_ms": 151.11260000000038,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 265,
+        "tx_hash": "0x14b91ff5b6d3b6d553764e2352efc43adbe9d550d5d232f2811460a09cd11e8a"
+      },
+      {
+        "latency_ms": 181.1750000000029,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 268,
+        "tx_hash": "0x4b63c7d57d8a2a79d8dd56cd7dc6f8bfe3010876462d33ac2d348b625a0c2239"
+      },
+      {
+        "latency_ms": 150.8833999999988,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 271,
+        "tx_hash": "0x1352ea962b8c5213975ee89ea54355cf87bc71081a990ea6d8fe0948c68936a9"
+      },
+      {
+        "latency_ms": 203.82450000000244,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 274,
+        "tx_hash": "0x7a874a977b933c61cecdaf0242afb402cc76ea219ea102c5d0ccb2eaa9c59e8a"
+      },
+      {
+        "latency_ms": 163.1376999999993,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 277,
+        "tx_hash": "0xbf1d05d5d8cae7a685b486fc4d4999d727d1c279f07505523b2358d9b752ed10"
+      },
+      {
+        "latency_ms": 175.25600000000122,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 280,
+        "tx_hash": "0x54719128cb44eec211ed4097b7233acbb7c8c7fccaa3e9b2738f90ce7077f09c"
+      },
+      {
+        "latency_ms": 152.3341999999975,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 283,
+        "tx_hash": "0xd3a2b51edf67290edc4fd6edca67421e444fb5c279db8cdd6dcaed115dd75426"
+      },
+      {
+        "latency_ms": 198.83980000000156,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 286,
+        "tx_hash": "0xa88891b74396465b3e270e5014b7cb548e967b148fe04986118e128116f74569"
+      },
+      {
+        "latency_ms": 152.54579999999987,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 289,
+        "tx_hash": "0xcde87bdb85735538ac1cc59401ce870c5021ffc9acc0a6f0551d57fde0b4eaf6"
+      },
+      {
+        "latency_ms": 184.58150000000023,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 292,
+        "tx_hash": "0x0652815e05484130c0b435c971b589027d58a47a65cab3159685a06dbc9abec4"
+      },
+      {
+        "latency_ms": 139.13440000000264,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 295,
+        "tx_hash": "0x349ee3c6114fc4380ff41b79c642505f78dc5367d6e5105fd8e4261d1a85b402"
+      },
+      {
+        "latency_ms": 150.87969999999768,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 298,
+        "tx_hash": "0xc179e3a3475aee51852f084be1531d47b1c51e4eb28ff39ecdc48c8df4092382"
+      },
+      {
+        "latency_ms": 151.02900000000227,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 301,
+        "tx_hash": "0x1c00f4f1c1b0c3031a1d4849458339a0ac2c896b6ba89aa1c3192d7b1455d044"
+      },
+      {
+        "latency_ms": 156.59070000000065,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 304,
+        "tx_hash": "0x397845e2e9cf5dc89447918b2230a892d3d691fbaf7826434b2947499c663c3c"
+      },
+      {
+        "latency_ms": 151.43509999999515,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 307,
+        "tx_hash": "0xdc0663b281776f1ca90490a3beba5c55776c09a6c28c8c54706cfc36f1f27a06"
+      },
+      {
+        "latency_ms": 174.24589999999444,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 310,
+        "tx_hash": "0xb30437088f109176dacef73fee32f30533b22e7ff720957e6e0b9d937ad5a157"
+      },
+      {
+        "latency_ms": 149.9360000000015,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 313,
+        "tx_hash": "0x55306c44e171be9b5814a75d069d148746d26e235dc8cd24ccc04453117acdb6"
+      },
+      {
+        "latency_ms": 173.25910000000295,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 316,
+        "tx_hash": "0xa2b22b4b3749d0f420587e9c6f070dc00b67bb25bb54a030797847f731af4d03"
+      },
+      {
+        "latency_ms": 164.89099999999598,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 319,
+        "tx_hash": "0x08736b2d236aae994ef2f02e2c1d170c500ebe23e61cbb2134f610f8ea66cdc3"
+      },
+      {
+        "latency_ms": 166.50360000000364,
+        "gas_used": 47945,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.00004794500038356,
+        "gas_cost_gwei": 47945.00038356,
+        "block_number": 322,
+        "tx_hash": "0xc9939e9d334cd2639c08983e5df6c09afe99d3d34364dac1749caf77810c5894"
+      }
+    ],
+    "revokeAccess": [
+      {
+        "latency_ms": 208.4353999999994,
+        "gas_used": 26011,
+        "gas_price_wei": 1034193639,
+        "gas_cost_eth": 0.000026900410744029,
+        "gas_cost_gwei": 26900.410744029,
+        "block_number": 26,
+        "tx_hash": "0xb6b044531c5a28d8632b534c960e2faa2d925c1423aa0e1e7018d5e9b90de4c3"
+      },
+      {
+        "latency_ms": 123.64580000000024,
+        "gas_used": 26011,
+        "gas_price_wei": 1022947978,
+        "gas_cost_eth": 0.000026607899855758,
+        "gas_cost_gwei": 26607.899855758,
+        "block_number": 29,
+        "tx_hash": "0x5ea7c970bf28199250a8c7e8b2b8919c268ec0d0ca80661abe4dcf7d5bcc9622"
+      },
+      {
+        "latency_ms": 208.95240000000103,
+        "gas_used": 26011,
+        "gas_price_wei": 1015400809,
+        "gas_cost_eth": 0.000026411590442899,
+        "gas_cost_gwei": 26411.590442899,
+        "block_number": 32,
+        "tx_hash": "0xf55b58cf2b9dc0cc37956e8b6ffe7f754fe5148daf4bb9096dae0595b4c47857"
+      },
+      {
+        "latency_ms": 198.13950000000114,
+        "gas_used": 26011,
+        "gas_price_wei": 1010335766,
+        "gas_cost_eth": 0.000026279843609426,
+        "gas_cost_gwei": 26279.843609426,
+        "block_number": 35,
+        "tx_hash": "0x9069824c6ea4bdbcca4c15318cd216a8664580014dbf1828080a787083c5f129"
+      },
+      {
+        "latency_ms": 204.07480000000032,
+        "gas_used": 26011,
+        "gas_price_wei": 1006936523,
+        "gas_cost_eth": 0.000026191425899753,
+        "gas_cost_gwei": 26191.425899753,
+        "block_number": 38,
+        "tx_hash": "0x63c72413f65ae3fdb3fec27800b14a1ad3431d2e35c7fe623914e4f8541ba1ec"
+      },
+      {
+        "latency_ms": 164.8655000000017,
+        "gas_used": 26011,
+        "gas_price_wei": 1004655229,
+        "gas_cost_eth": 0.000026132087161519,
+        "gas_cost_gwei": 26132.087161519,
+        "block_number": 41,
+        "tx_hash": "0x236d8d6237b3314c6756205492ed3331b6def2b31bf513c853edca4cda31354a"
+      },
+      {
+        "latency_ms": 190.00990000000093,
+        "gas_used": 26011,
+        "gas_price_wei": 1003124211,
+        "gas_cost_eth": 0.000026092263852321,
+        "gas_cost_gwei": 26092.263852321,
+        "block_number": 44,
+        "tx_hash": "0xcd35a2b7189f3dd536325d9ffa1ee41fae38df8105d69fbbf44efdb8154e7db5"
+      },
+      {
+        "latency_ms": 181.36189999999988,
+        "gas_used": 26011,
+        "gas_price_wei": 1002096716,
+        "gas_cost_eth": 0.000026065537679876,
+        "gas_cost_gwei": 26065.537679876,
+        "block_number": 47,
+        "tx_hash": "0x4f0afdd31652815a6e7c062a49753516c6b52c5c26f071867d1105ccf1724687"
+      },
+      {
+        "latency_ms": 214.34789999999884,
+        "gas_used": 26011,
+        "gas_price_wei": 1001407146,
+        "gas_cost_eth": 0.000026047601274606,
+        "gas_cost_gwei": 26047.601274606,
+        "block_number": 50,
+        "tx_hash": "0x23496bc3d8a9c87dac8172b1af96d9599c6ee37f6ed25914055cc909913c09fe"
+      },
+      {
+        "latency_ms": 200.27089999999953,
+        "gas_used": 26011,
+        "gas_price_wei": 1000944363,
+        "gas_cost_eth": 0.000026035563825993,
+        "gas_cost_gwei": 26035.563825993,
+        "block_number": 53,
+        "tx_hash": "0xb5ebeeac81cb05a2b44747ecca4e15ed3035b0c32baf694f6be63d865dd3d807"
+      },
+      {
+        "latency_ms": 191.20830000000024,
+        "gas_used": 26023,
+        "gas_price_wei": 1000633780,
+        "gas_cost_eth": 0.00002603949285694,
+        "gas_cost_gwei": 26039.49285694,
+        "block_number": 56,
+        "tx_hash": "0xfb366a789726e4b176051fea7355f4f08086340d46bc79942edf032fec60ae40"
+      },
+      {
+        "latency_ms": 164.26180000000022,
+        "gas_used": 26023,
+        "gas_price_wei": 1000425343,
+        "gas_cost_eth": 0.000026034068700889,
+        "gas_cost_gwei": 26034.068700889,
+        "block_number": 59,
+        "tx_hash": "0x6fd563bb0405f9d9fd0f7cb10f0c61c8eab5f43a161b1f48543a9173eb53b392"
+      },
+      {
+        "latency_ms": 183.10930000000008,
+        "gas_used": 26023,
+        "gas_price_wei": 1000285457,
+        "gas_cost_eth": 0.000026030428447511,
+        "gas_cost_gwei": 26030.428447511,
+        "block_number": 62,
+        "tx_hash": "0x4e3fc773180777dff6739775ad16a2e62fb415d738c5e78e29aaea5e68e8fa4b"
+      },
+      {
+        "latency_ms": 156.59599999999955,
+        "gas_used": 26023,
+        "gas_price_wei": 1000191576,
+        "gas_cost_eth": 0.000026027985382248,
+        "gas_cost_gwei": 26027.985382248,
+        "block_number": 65,
+        "tx_hash": "0x21e4298e516bc859bbf1b3c70e47cf01d391055c230508bf8a3c691ce1b66c5f"
+      },
+      {
+        "latency_ms": 194.83109999999942,
+        "gas_used": 26023,
+        "gas_price_wei": 1000128572,
+        "gas_cost_eth": 0.000026026345829156,
+        "gas_cost_gwei": 26026.345829156,
+        "block_number": 68,
+        "tx_hash": "0xb2bb7d248c96ff39ed7ff9161173f396239802913dbe56e1262cbea17dc42e8d"
+      },
+      {
+        "latency_ms": 160.59920000000056,
+        "gas_used": 26023,
+        "gas_price_wei": 1000086288,
+        "gas_cost_eth": 0.000026025245472624,
+        "gas_cost_gwei": 26025.245472624,
+        "block_number": 71,
+        "tx_hash": "0x43eeab8536aa59c4770c023093cb8f89b01c5345ec1c1a877553fa44a9a1a0ba"
+      },
+      {
+        "latency_ms": 193.90239999999903,
+        "gas_used": 26023,
+        "gas_price_wei": 1000057911,
+        "gas_cost_eth": 0.000026024507017953,
+        "gas_cost_gwei": 26024.507017953,
+        "block_number": 74,
+        "tx_hash": "0xc577b4ff0034f96c11322d375417590a7a19348d31e920d045eeaa43ca74d8da"
+      },
+      {
+        "latency_ms": 168.07749999999942,
+        "gas_used": 26023,
+        "gas_price_wei": 1000038866,
+        "gas_cost_eth": 0.000026024011409918,
+        "gas_cost_gwei": 26024.011409918,
+        "block_number": 77,
+        "tx_hash": "0x27152afe3c6048947848a704c6c5e6652e0e854930dde1138fef6755b0d213b2"
+      },
+      {
+        "latency_ms": 185.8824999999997,
+        "gas_used": 26023,
+        "gas_price_wei": 1000026085,
+        "gas_cost_eth": 0.000026023678809955,
+        "gas_cost_gwei": 26023.678809955,
+        "block_number": 80,
+        "tx_hash": "0xc2a8f17e9402782504918ec2ea102c1c7d74e3fa86b7e55c7cd90640eadd78a9"
+      },
+      {
+        "latency_ms": 213.3137999999999,
+        "gas_used": 26023,
+        "gas_price_wei": 1000017508,
+        "gas_cost_eth": 0.000026023455610684,
+        "gas_cost_gwei": 26023.455610684,
+        "block_number": 83,
+        "tx_hash": "0x8b9443e2c698cec2f1a25e854b84aca2136fd054b6668e118f59e7ccd72573b6"
+      },
+      {
+        "latency_ms": 180.01300000000265,
+        "gas_used": 26023,
+        "gas_price_wei": 1000011751,
+        "gas_cost_eth": 0.000026023305796273,
+        "gas_cost_gwei": 26023.305796273,
+        "block_number": 86,
+        "tx_hash": "0x6d49b3c080658625f474e5817653cdb6367672793313558fd064e748022c978e"
+      },
+      {
+        "latency_ms": 179.23639999999796,
+        "gas_used": 26023,
+        "gas_price_wei": 1000007888,
+        "gas_cost_eth": 0.000026023205269424,
+        "gas_cost_gwei": 26023.205269424,
+        "block_number": 89,
+        "tx_hash": "0x17c6890f1fa622ba0451dda97c69b7e8dcb612ed8c3698f8f9b2f3b5e85cf035"
+      },
+      {
+        "latency_ms": 161.787900000003,
+        "gas_used": 26023,
+        "gas_price_wei": 1000005295,
+        "gas_cost_eth": 0.000026023137791785,
+        "gas_cost_gwei": 26023.137791785,
+        "block_number": 92,
+        "tx_hash": "0x0b0cdbba6064220d6e3db19342e10c8d32a5c01e4ecfe740f28b7d4c40f8750a"
+      },
+      {
+        "latency_ms": 208.8106000000007,
+        "gas_used": 26023,
+        "gas_price_wei": 1000003555,
+        "gas_cost_eth": 0.000026023092511765,
+        "gas_cost_gwei": 26023.092511765,
+        "block_number": 95,
+        "tx_hash": "0xa9db764b47d8fd69e5a7605a35034bcf568050352bc2d3b868f47f6fcd983a9d"
+      },
+      {
+        "latency_ms": 147.67150000000038,
+        "gas_used": 26023,
+        "gas_price_wei": 1000002387,
+        "gas_cost_eth": 0.000026023062116901,
+        "gas_cost_gwei": 26023.062116901,
+        "block_number": 98,
+        "tx_hash": "0xbc201e3bdae1c2902d23e3728c6de0fbf842c01a3b339a13dcadec8f7e83ea75"
+      },
+      {
+        "latency_ms": 181.35879999999815,
+        "gas_used": 26023,
+        "gas_price_wei": 1000001603,
+        "gas_cost_eth": 0.000026023041714869,
+        "gas_cost_gwei": 26023.041714869,
+        "block_number": 101,
+        "tx_hash": "0x8b0e0869ed2f4ae230e91e33f16204efca07b2a85e9109a554133c0a9d5f9e03"
+      },
+      {
+        "latency_ms": 169.54290000000037,
+        "gas_used": 26023,
+        "gas_price_wei": 1000001077,
+        "gas_cost_eth": 0.000026023028026771,
+        "gas_cost_gwei": 26023.028026771,
+        "block_number": 104,
+        "tx_hash": "0x252423620bbdb69684fc02384aba1fa42300aece558d20efab4ff75a63a0417a"
+      },
+      {
+        "latency_ms": 195.7957000000024,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000724,
+        "gas_cost_eth": 0.000026023018840652,
+        "gas_cost_gwei": 26023.018840652,
+        "block_number": 107,
+        "tx_hash": "0x460d03c689c6e556a53b25ab5013f639a65ea4b7e0e77b9b8cb409dbddf00eea"
+      },
+      {
+        "latency_ms": 163.43049999999857,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000487,
+        "gas_cost_eth": 0.000026023012673201,
+        "gas_cost_gwei": 26023.012673201,
+        "block_number": 110,
+        "tx_hash": "0x26f42da9dfe97f128569681502fd9e0df96f70684af5897325f7407c09fc8f7b"
+      },
+      {
+        "latency_ms": 181.39520000000266,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000329,
+        "gas_cost_eth": 0.000026023008561567,
+        "gas_cost_gwei": 26023.008561567,
+        "block_number": 113,
+        "tx_hash": "0x6a408746da2e6a0fe9e84ef52aabf3efd18da30d112e607990ea076951587440"
+      },
+      {
+        "latency_ms": 145.79650000000038,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000222,
+        "gas_cost_eth": 0.000026023005777106,
+        "gas_cost_gwei": 26023.005777106,
+        "block_number": 116,
+        "tx_hash": "0x72c206fd07c76fc8ce6fb712cb4359572e246be5d1376c8d41b845662d424a89"
+      },
+      {
+        "latency_ms": 210.9158000000025,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000150,
+        "gas_cost_eth": 0.00002602300390345,
+        "gas_cost_gwei": 26023.00390345,
+        "block_number": 119,
+        "tx_hash": "0x165ea2d381e21dd20fdaaa3f8758e2e10c1739d73eb60b66651ae08b7a62a468"
+      },
+      {
+        "latency_ms": 167.05169999999998,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000102,
+        "gas_cost_eth": 0.000026023002654346,
+        "gas_cost_gwei": 26023.002654346,
+        "block_number": 122,
+        "tx_hash": "0x4fddd1eb04379e3daa80dd472914d8e5a9fc56551dc5f9f834c4ad5f9eb9a4c7"
+      },
+      {
+        "latency_ms": 198.40920000000187,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000070,
+        "gas_cost_eth": 0.00002602300182161,
+        "gas_cost_gwei": 26023.00182161,
+        "block_number": 125,
+        "tx_hash": "0xe63142f1d93e87f8a77ce38a3dc2c296bbcb125932e70565687cc5590b076fcb"
+      },
+      {
+        "latency_ms": 162.5186999999969,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000049,
+        "gas_cost_eth": 0.000026023001275127,
+        "gas_cost_gwei": 26023.001275127,
+        "block_number": 128,
+        "tx_hash": "0x1bb34cead428b39c617c28eb814ad3a5490abe54c32e517459cd202581e94b07"
+      },
+      {
+        "latency_ms": 182.2589999999982,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000034,
+        "gas_cost_eth": 0.000026023000884782,
+        "gas_cost_gwei": 26023.000884782,
+        "block_number": 131,
+        "tx_hash": "0x04be83b444bd1a02704891c43edb7919a2b51ec4aacbaa1dfe0d72ba4fb6c9a8"
+      },
+      {
+        "latency_ms": 178.49309999999969,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000024,
+        "gas_cost_eth": 0.000026023000624552,
+        "gas_cost_gwei": 26023.000624552,
+        "block_number": 134,
+        "tx_hash": "0x0c29780e3aa8fc93d7179f1195539e959a856b04ccfdd69ea209b8a731a3a5d9"
+      },
+      {
+        "latency_ms": 195.09870000000228,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000018,
+        "gas_cost_eth": 0.000026023000468414,
+        "gas_cost_gwei": 26023.000468414,
+        "block_number": 137,
+        "tx_hash": "0x6523a2e0120e73725bf9449cc3a2bd373d4ac3782aab56046bac79210bc5cddf"
+      },
+      {
+        "latency_ms": 172.65239999999903,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000014,
+        "gas_cost_eth": 0.000026023000364322,
+        "gas_cost_gwei": 26023.000364322,
+        "block_number": 140,
+        "tx_hash": "0x85e1af1f7f7f51268c5515227818906beb447e4b2a6e6c183d68175ff5cd4592"
+      },
+      {
+        "latency_ms": 214.1724000000031,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000011,
+        "gas_cost_eth": 0.000026023000286253,
+        "gas_cost_gwei": 26023.000286253,
+        "block_number": 143,
+        "tx_hash": "0xdbc30bcdd3f8a2bd319056578e342b472fd145fc253fbab3e8406d997510e0ee"
+      },
+      {
+        "latency_ms": 153.23530000000028,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 146,
+        "tx_hash": "0xd5f3c3a0b4ac6a90ad8c303b282b96e39ea5d3a5eb6c27779064f8d5b1666baa"
+      },
+      {
+        "latency_ms": 194.97149999999965,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 149,
+        "tx_hash": "0x0e23af6e3d1b9271145a3fac36b6b77e4d78af7d46ba2232212d86bf44c95638"
+      },
+      {
+        "latency_ms": 164.05709999999817,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 152,
+        "tx_hash": "0x74499e42476fdda5b978094d02b526d4a91ee5efa648ace79a819074f0b3c431"
+      },
+      {
+        "latency_ms": 213.01420000000144,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 155,
+        "tx_hash": "0x4e1ab26d894131992277dda49fe8a8ad61b46d49d0f1364a91334b9e402d6dfb"
+      },
+      {
+        "latency_ms": 205.1944999999978,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 158,
+        "tx_hash": "0xab2009240ca702cce0f5728d0a5ce74cb453e1b7e0a72820543e5bc079b5b33c"
+      },
+      {
+        "latency_ms": 209.58299999999872,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 161,
+        "tx_hash": "0x08f01428e02861f3988569e2ac990147dea6930cf76ab246ee08cb35a6d19286"
+      },
+      {
+        "latency_ms": 179.35639999999694,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 164,
+        "tx_hash": "0x4304d2180386255237d189d3c937da185d22b9fb6e061a64961a1bfc7f5c8b0b"
+      },
+      {
+        "latency_ms": 195.70500000000175,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 167,
+        "tx_hash": "0x81d859ea27e9e6ddfb269db2d0ec22c5c2654e484b69f99d14789cccbeae085a"
+      },
+      {
+        "latency_ms": 179.91120000000228,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 170,
+        "tx_hash": "0x2aa831ca33a0cff85faf03b01f7da8289728af0de63ffe845f8ee1dea4b817fc"
+      },
+      {
+        "latency_ms": 211.52260000000388,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 173,
+        "tx_hash": "0x4df58d5855c2fb84d9c0bc39435c290575d3a8d55a0244ae355b271ccbe08a75"
+      },
+      {
+        "latency_ms": 149.55620000000636,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 176,
+        "tx_hash": "0xe95585971ad8e02920012603c6c924fd461202fabae3bfb964b09dccb0fa23f7"
+      },
+      {
+        "latency_ms": 197.97099999999773,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 179,
+        "tx_hash": "0xdee45ee85e6bd52416fa6274469bef5fc19b996bee8d2648796cf0ed4dc596d1"
+      },
+      {
+        "latency_ms": 149.3481000000029,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 182,
+        "tx_hash": "0xd513dd49f8adadbfb43bbeb179843d5d07d728b8d010c4cd4b372e457f900f09"
+      },
+      {
+        "latency_ms": 181.2271000000037,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 185,
+        "tx_hash": "0x7d98d32eef25a77b950fb6dac9c7ed907412a57200599272539afdcba6a8ab4a"
+      },
+      {
+        "latency_ms": 151.39330000000336,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 188,
+        "tx_hash": "0x596c26299f50cf65cd7bbae26a787e107c6cce633e16ac8762649d96fb1f683f"
+      },
+      {
+        "latency_ms": 198.02820000000065,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 191,
+        "tx_hash": "0x9d84a30a7dd02af3569e814719c79afef3e5e2a2ffcc91791a9e4283956613df"
+      },
+      {
+        "latency_ms": 162.83559999999852,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 194,
+        "tx_hash": "0xfc6875d0ac1e1b3f1cdddf5b77ec61399e72d8eb2dd589c2f9316d874b873499"
+      },
+      {
+        "latency_ms": 173.08540000000357,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 197,
+        "tx_hash": "0xb585b288058eb1c5dcd674d0f3335f7a2a1c2bb1bd5843df584cca7fa856772d"
+      },
+      {
+        "latency_ms": 179.93959999999788,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 200,
+        "tx_hash": "0xab9e5300ab1f28327e4135719ced4710ca4c877cf7bddb72861161f055567cea"
+      },
+      {
+        "latency_ms": 183.76330000000598,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 203,
+        "tx_hash": "0x5073a83edb80318a7ff1f425078b914733b2f5a6e7712244a40545cea2b7f832"
+      },
+      {
+        "latency_ms": 179.43219999999565,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 206,
+        "tx_hash": "0x74060672e83e8660c9f1b2979c4cc115d7712f570ec869b318f6c7e5104482b9"
+      },
+      {
+        "latency_ms": 210.13089999999647,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 209,
+        "tx_hash": "0x52129784c343c05ffc1c8cb473557dde3cbe38e63ea05f2bc621f3467f2e9cd3"
+      },
+      {
+        "latency_ms": 174.04389999999694,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 212,
+        "tx_hash": "0x1cfffcf7ec834061476cf9a0dfc281d10ef30ec995f72548bc85b0c5ccfe8ddd"
+      },
+      {
+        "latency_ms": 209.12610000000132,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 215,
+        "tx_hash": "0x4762cd5d32aaa39075977a4d7f5fff60d432a89dabda3cc0d185cdb4b90eac29"
+      },
+      {
+        "latency_ms": 150.09689999999682,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 218,
+        "tx_hash": "0x5388f8e6e433f8127f11d3ff0f1f4f982aff97c1e5398bf80d818313cdacec2e"
+      },
+      {
+        "latency_ms": 179.84360000000015,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 221,
+        "tx_hash": "0xbdd833aa89590ab650e39acc1c01032085105ae8d895857c9edbf6ca1c072b0b"
+      },
+      {
+        "latency_ms": 167.15999999999622,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 224,
+        "tx_hash": "0x4ec2e62412311048cfb8f15b1a380c07ede41b9973d036d3abf52cea7155a5cc"
+      },
+      {
+        "latency_ms": 170.73489999999583,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 227,
+        "tx_hash": "0x747aa8f6737e31425b08c49a94e30343a7f159ee7b6c388949127655a305dd29"
+      },
+      {
+        "latency_ms": 176.92829999999958,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 230,
+        "tx_hash": "0xfe81791e7f5c413c99fd0ffa02fb41dacdbd00ac2fad70adaed64337c66abf4f"
+      },
+      {
+        "latency_ms": 183.83740000000398,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 233,
+        "tx_hash": "0x31bd75694eb0c4a9112e0ff451af703fdfc688b2090e1d4868c68516c2c38d93"
+      },
+      {
+        "latency_ms": 163.99200000000565,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 236,
+        "tx_hash": "0x87663f8456508d0b83df6ff8b4a321635cd77e8a78e53e1f518b87fee11fbfd9"
+      },
+      {
+        "latency_ms": 180.37080000000424,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 239,
+        "tx_hash": "0x33deb1ab27812f79165aa5e81ecb1a782c0d339d93750738694ef35ea8dc9ec2"
+      },
+      {
+        "latency_ms": 135.67079999999987,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 242,
+        "tx_hash": "0x4ed74a9a3d89bb7bff5020ec9da95260c6db835f8947c7f70596c8fcb18f7648"
+      },
+      {
+        "latency_ms": 185.6504000000059,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 245,
+        "tx_hash": "0x37bb7f12a46c60801d05b7330ecda8e7f9779794d457f9559970b0d644efe13e"
+      },
+      {
+        "latency_ms": 177.80849999999919,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 248,
+        "tx_hash": "0x7098e134e6f677c8fd6eeb93596f4382abf75c74d98edb7bb53098f7e3606015"
+      },
+      {
+        "latency_ms": 279.52210000000196,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 251,
+        "tx_hash": "0xf08d8b081aa7b7a6e22046fb57335a5b21a28c37ed840519e1abd358d1ede136"
+      },
+      {
+        "latency_ms": 197.59019999999873,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 254,
+        "tx_hash": "0x62dcf9e06a22e585111ac6e5775597c052584649ef012b123629d3d8a57ca518"
+      },
+      {
+        "latency_ms": 162.8093000000008,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 257,
+        "tx_hash": "0x27626ad39b6a8691ce4155c719f0f4f8c66dcd049b8c8a80fd5bd50863d033be"
+      },
+      {
+        "latency_ms": 155.17519999999786,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 260,
+        "tx_hash": "0x3b782e2f6f932465242e398052e9134d5304e977fce61dacd1c64480daa02ba5"
+      },
+      {
+        "latency_ms": 148.99369999999908,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 263,
+        "tx_hash": "0x8c91efd28326d9e34492858453a6bdf40ce4011da2de5e5696e07dae006ef451"
+      },
+      {
+        "latency_ms": 181.29159999999683,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 266,
+        "tx_hash": "0x7c87615d67f1291202764347c59305e5d2f8806445fb9af75747df5ca252c302"
+      },
+      {
+        "latency_ms": 146.8804999999993,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 269,
+        "tx_hash": "0x273eaf052caa53a7cacfd2bb5d4f2f49081b57016599c3c50f71f60260bcfb54"
+      },
+      {
+        "latency_ms": 196.79389999999694,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 272,
+        "tx_hash": "0x24972d5a4c5e4573cb1419662a8cd38bf0f7081f0658fa34ef2f1cca407d976a"
+      },
+      {
+        "latency_ms": 165.01780000000144,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 275,
+        "tx_hash": "0xba8ab9fbdb50fd4c755b31fc77af182e900fd050bfc8112109ac449406c29880"
+      },
+      {
+        "latency_ms": 177.44019999999728,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 278,
+        "tx_hash": "0x23271d2c75599d5f005a890610b2e4564240afb7fb7f0f7168567b726e7397e0"
+      },
+      {
+        "latency_ms": 181.26000000000204,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 281,
+        "tx_hash": "0xc20837b818375e1a3ada0812ddd34a510b857fa9be637125821ce58cba61c01a"
+      },
+      {
+        "latency_ms": 179.30299999999988,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 284,
+        "tx_hash": "0x4d80ca76ff617e9b916af4a61126adb5547e245d70eda1c7612fb6c18498aa13"
+      },
+      {
+        "latency_ms": 166.16909999999916,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 287,
+        "tx_hash": "0xc57141c94df0718e2460f55584cc8aa5f6dccb06769f7ab6faa7c8cb5a3bb918"
+      },
+      {
+        "latency_ms": 195.8466999999946,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 290,
+        "tx_hash": "0x34a544ed234319f8535b4af0253c0719b555cc1ee344de034b36b447b53bbfe8"
+      },
+      {
+        "latency_ms": 163.59679999999935,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 293,
+        "tx_hash": "0x301738cf3de4e8fd4435a1d818bbbbeeac680ae5351098fc45dd30d894da4127"
+      },
+      {
+        "latency_ms": 200.96240000000398,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 296,
+        "tx_hash": "0x307bc41f5289c645586747c3a14a878cfb810ef8da87096b170201e4efb9d010"
+      },
+      {
+        "latency_ms": 180.2172999999966,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 299,
+        "tx_hash": "0x14084d69ab37745dd10912241e2352d9605ad557357179fe1d44d3962a597d42"
+      },
+      {
+        "latency_ms": 183.02069999999367,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 302,
+        "tx_hash": "0x6f7101a8b73a582729eb0c2901956a025714f12d18b722fe1bea462895a1283b"
+      },
+      {
+        "latency_ms": 161.64489999999932,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 305,
+        "tx_hash": "0xcf05976d006f83e8ec06996c428baf5ad316e4a54acde05003207d32aa65c4c6"
+      },
+      {
+        "latency_ms": 178.61099999999715,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 308,
+        "tx_hash": "0xd27ae93b39b6295162336c430a67d231ad4fd2542e45f3f89aa033064f7ce699"
+      },
+      {
+        "latency_ms": 165.86589999999705,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 311,
+        "tx_hash": "0xac42e5870445ff22e738aceb94cd7ca19b80347fdcde06d8d13213968d2ec558"
+      },
+      {
+        "latency_ms": 179.41289999999572,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 314,
+        "tx_hash": "0x0ec767c4ea0750270c112ad81adf32dee3ad721e6536bf9f91435bbd5a109500"
+      },
+      {
+        "latency_ms": 194.32690000000002,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 317,
+        "tx_hash": "0xd7433d79080afbed62c189da6397c9bb849fb5ae73942bf8ed2f7238386a5cdd"
+      },
+      {
+        "latency_ms": 175.65519999999378,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 320,
+        "tx_hash": "0xdaae81a4bbecdc75a8002c6410cb1bfdf0c59409dc32d0ab8aab73fc8b530482"
+      },
+      {
+        "latency_ms": 154.32390000000305,
+        "gas_used": 26023,
+        "gas_price_wei": 1000000008,
+        "gas_cost_eth": 0.000026023000208184,
+        "gas_cost_gwei": 26023.000208184,
+        "block_number": 323,
+        "tx_hash": "0x3c01d9db03130215bd96a399f75f712d4c3695c9b638ee7ef221125992428620"
+      }
+    ]
+  }
+}

@@ -6,15 +6,17 @@ import csv
 from cryptography.fernet import Fernet
 from web3 import Web3
 
-# 1. Web3 Setup
 RPC_URL = "http://127.0.0.1:8545"
 w3 = Web3(Web3.HTTPProvider(RPC_URL))
 
 CONTRACT_ADDRESS = "0x5FbDB2315678afecb367f032d93F642f64180aa3"
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(BASE_DIR)
 ABI_PATH = os.path.join(BASE_DIR, "artifacts", "contracts", "EHRStorage.sol", "EHRStorage.json")
-EHR_CSV_PATH = os.path.join(BASE_DIR, "..", "EHR.csv")
+EHR_CSV_PATH = os.path.join(ROOT, "ehr", "data", "EHR.csv")
+RESULTS_DIR = os.path.join(BASE_DIR, "results")
+os.makedirs(RESULTS_DIR, exist_ok=True)
 
 with open(ABI_PATH, "r") as f:
     contract_abi = json.load(f)["abi"]
@@ -24,11 +26,9 @@ contract = w3.eth.contract(address=CONTRACT_ADDRESS, abi=contract_abi)
 SENDER_ACCOUNT = w3.eth.accounts[0]
 DOCTOR_ACCOUNT = w3.eth.accounts[1]
 
-# Encryption Setup
 KEY = Fernet.generate_key()
 cipher = Fernet(KEY)
 
-# Test Batch Sizes
 BATCH_SIZES = [10, 100, 500, 1000]
 
 def load_csv_data(limit):
@@ -107,7 +107,7 @@ def run_scalability_test():
         results.append(res)
 
     # Save Results to CSV
-    output_csv = os.path.join(BASE_DIR, "scalability_results.csv")
+    output_csv = os.path.join(RESULTS_DIR, "scalability_results.csv")
     fieldnames = list(results[0].keys())
     with open(output_csv, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)

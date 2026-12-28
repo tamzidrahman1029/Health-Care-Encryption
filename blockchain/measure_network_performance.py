@@ -5,7 +5,6 @@ import os
 from cryptography.hazmat.primitives.asymmetric import padding
 from cryptography.hazmat.primitives import serialization, hashes
 
-# Configuration
 HOSPITAL_A_URL = "http://127.0.0.1:5000"  # Hospital A API / Server URL
 HOSPITAL_B_URL = "http://127.0.0.1:5001"  # Hospital B API / Client URL
 

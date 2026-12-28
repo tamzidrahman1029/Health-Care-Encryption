@@ -1,6 +1,7 @@
 const hre = require("hardhat");
 const { execSync } = require("child_process");
 const fs = require("fs");
+const path = require("path");
 const crypto = require("crypto");
 
 async function main() {
@@ -31,9 +32,10 @@ async function main() {
   console.log("\n[2] Off-Chain Storage: Uploading Encrypted Payload...");
   const t2 = performance.now();
   
-  const storagePath = "D:/Encryption/private_storage/E2E_PATIENT_101.bin";
-  if (!fs.existsSync("D:/Encryption/private_storage")) {
-    fs.mkdirSync("D:/Encryption/private_storage", { recursive: true });
+  const storageDir = path.join(__dirname, "..", "api", "private_storage");
+  const storagePath = path.join(storageDir, "E2E_PATIENT_101.bin");
+  if (!fs.existsSync(storageDir)) {
+    fs.mkdirSync(storageDir, { recursive: true });
   }
   fs.writeFileSync(storagePath, encryptedPayload);
   const storageUrl = "http://127.0.0.1:8000/download/E2E_PATIENT_101";

@@ -14,7 +14,7 @@ async function main() {
   }
 
   if (!fs.existsSync(contractPath)) {
-    console.error(`[-] File EHRStorage.sol not found! Please place EHRStorage.sol in D:\\Encryption or D:\\Encryption\\contracts.`);
+    console.error(`[-] File EHRStorage.sol not found! Expected it in blockchain/contracts/EHRStorage.sol.`);
     return;
   }
 
