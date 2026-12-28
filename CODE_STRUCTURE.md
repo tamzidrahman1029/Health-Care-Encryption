@@ -14,7 +14,6 @@ The repository root is `D:\Encryption`. Scripts resolve their input, key, and ou
 | `blockchain/` | `EHRStorage.sol`, Hardhat configuration/deployment/benchmark/audit scripts, `EHRStorage_ABI.json`, compiled artifacts, and benchmark outputs in `results/`. |
 | `HospitalB_Node/` | Hospital A to Hospital B end-to-end sharing demo (`hospital_b_receive.py`) and the encrypted sample file produced by the demo. |
 | `storage/` | Local off-chain object storage services (`fastapi_storage.py` and legacy `legacy/storage_server.py`) plus stored encrypted files in `ehr_object_storage/`. |
-| `paper/` | IEEEtran LaTeX source (`main.tex`), compiled PDF (`main.pdf`), generated figures (`figures/`), and submission checklist (`README.md`). |
 
 ## Common Commands
 

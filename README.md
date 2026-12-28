@@ -9,4 +9,3 @@ Implementation and experiment artifacts for a secure hospital-to-hospital EHR sh
 
 See `CODE_STRUCTURE.md` for the folder-by-folder map and run commands.
 See `REVISION_SUMMARY.md` for the final measured results.
-See `paper/main.pdf` for the IEEE-format manuscript and `paper/README.md` for compilation instructions and the pre-submission checklist.

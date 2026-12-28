@@ -29,9 +29,3 @@
 
 # Snapshot cheatcodes output
 /snapshots
-
-# Paper build intermediates
-/paper/main.aux
-/paper/main.log
-/paper/main.out
-/paper/compile_output.txt
