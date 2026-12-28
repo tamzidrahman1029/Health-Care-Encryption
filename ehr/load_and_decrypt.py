@@ -1,15 +1,17 @@
 import base64
 import json
 import os
+from pathlib import Path
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives import serialization
 from cryptography.hazmat.primitives.asymmetric import ec
 
-# =====================================================================
-# 1. CRYPTOGRAPHIC KEY LOADERS
-# =====================================================================
+ROOT = Path(__file__).resolve().parent.parent
+KEYS_DIR = ROOT / "crypto" / "keys"
+DATA_DIR = ROOT / "ehr" / "data"
 
-def load_aes_key(file_path="aes_key.txt"):
+
+def load_aes_key(file_path=KEYS_DIR / "aes_key.txt"):
     """
     Load AES-256 Key from a Base64-encoded text file.
     """
@@ -17,7 +19,7 @@ def load_aes_key(file_path="aes_key.txt"):
         b64_str = f.read().strip()
     return base64.b64decode(b64_str)
 
-def load_ecc_private_key(file_path="ecc_private_key.pem"):
+def load_ecc_private_key(file_path=KEYS_DIR / "ecc_private_key.pem"):
     """
     Load ECC Private Key from a PEM formatted file.
     """
@@ -28,7 +30,7 @@ def load_ecc_private_key(file_path="ecc_private_key.pem"):
         )
     return private_key
 
-def load_ecc_public_key(file_path="ecc_public_key.pem"):
+def load_ecc_public_key(file_path=KEYS_DIR / "ecc_public_key.pem"):
     """
     Load ECC Public Key from a PEM formatted file.
     """
@@ -47,7 +49,7 @@ def load_binary_file(file_path):
 # 2. DECRYPTION ENGINE
 # =====================================================================
 
-def decrypt_ehr(aes_key, encrypted_file_path="encrypted_EHR.bin"):
+def decrypt_ehr(aes_key, encrypted_file_path=DATA_DIR / "encrypted_EHR.bin"):
     """
     Decrypts encrypted_EHR.bin using AES-256-GCM.
     Extracts the initial 12-byte Nonce and decrypts the remaining Ciphertext payload.
@@ -75,19 +77,19 @@ if __name__ == "__main__":
 
     try:
         # 1. Load AES Key from Base64 file
-        aes_key = load_aes_key("aes_key.txt")
+        aes_key = load_aes_key()
         print(f"[✓] AES Key Loaded Successfully (Key Size: {len(aes_key) * 8}-bit)")
 
         # 2. Load Elliptic Curve Cryptography (ECC) Keys from PEM files
-        ecc_priv = load_ecc_private_key("ecc_private_key.pem")
-        ecc_pub = load_ecc_public_key("ecc_public_key.pem")
+        ecc_priv = load_ecc_private_key()
+        ecc_pub = load_ecc_public_key()
         print(f"[✓] ECC Keypair Loaded Successfully (Curve: {ecc_priv.curve.name})")
 
         # 3. Load Post-Quantum ML-KEM / Kyber Binary Assets
-        mlkem_priv = load_binary_file("mlkem_private_key.bin")
-        mlkem_pub = load_binary_file("mlkem_public_key.bin")
-        mlkem_ct = load_binary_file("mlkem_ciphertext.bin")
-        mlkem_protected_aes = load_binary_file("mlkem_protected_aes_key.bin")
+        mlkem_priv = load_binary_file(KEYS_DIR / "mlkem_private_key.bin")
+        mlkem_pub = load_binary_file(KEYS_DIR / "mlkem_public_key.bin")
+        mlkem_ct = load_binary_file(KEYS_DIR / "mlkem_ciphertext.bin")
+        mlkem_protected_aes = load_binary_file(KEYS_DIR / "mlkem_protected_aes_key.bin")
         print(f"[✓] ML-KEM (Kyber) Post-Quantum Assets Loaded Successfully")
 
         # 4. Decrypt the Encrypted Electronic Health Record (EHR)
@@ -95,7 +97,7 @@ if __name__ == "__main__":
         print("[+] DECRYPTING 'encrypted_EHR.bin' USING LOADED AES-256 KEY...")
         print("=" * 65)
 
-        decrypted_str = decrypt_ehr(aes_key, "encrypted_EHR.bin")
+        decrypted_str = decrypt_ehr(aes_key)
 
         print("\n[SUCCESS] DECRYPTED EHR RECORD CONTENT:")
         try:
