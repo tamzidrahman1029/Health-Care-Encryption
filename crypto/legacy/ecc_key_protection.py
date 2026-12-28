@@ -1,14 +1,17 @@
+from pathlib import Path
+
 from cryptography.hazmat.primitives.asymmetric import ec
 from cryptography.hazmat.primitives import serialization
 
-# Generate ECC private key
+ROOT = Path(__file__).resolve().parents[2]
+KEYS_DIR = ROOT / "crypto" / "keys"
+KEYS_DIR.mkdir(parents=True, exist_ok=True)
+
 private_key = ec.generate_private_key(ec.SECP256R1())
 
-# Get the corresponding public key
 public_key = private_key.public_key()
 
-# Save private key
-with open("ecc_private_key.pem", "wb") as f:
+with open(KEYS_DIR / "ecc_private_key.pem", "wb") as f:
     f.write(
         private_key.private_bytes(
             encoding=serialization.Encoding.PEM,
@@ -17,8 +20,7 @@ with open("ecc_private_key.pem", "wb") as f:
         )
     )
 
-# Save public key
-with open("ecc_public_key.pem", "wb") as f:
+with open(KEYS_DIR / "ecc_public_key.pem", "wb") as f:
     f.write(
         public_key.public_bytes(
             encoding=serialization.Encoding.PEM,
